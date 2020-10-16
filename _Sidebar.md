@@ -3,7 +3,7 @@
 1.[*Rking32*](https://t.me/rking_32) ([*GitHub*](https://github.com/rking32))
 
 2.[*Cooldude69*](https://t.me/juznem)
-(*[GitHub*](https://github.com/jazz667))
+([*GitHub*](https://github.com/jazz667))
 
 3.[*Phyco-Ninja*](https://t.me/PhycoNinja13b) ([*GitHub*](https://github.com/Phyco-Ninja))
 
