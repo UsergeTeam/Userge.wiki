@@ -1,54 +1,24 @@
-# **A Faq by [Cooldude69](https://t.me/juznem)**
+## **A FAQ by [Cooldude69](https://t.me/juznem)**
 
-
-`The purpose of this guide to answer common questions regarding userge `
-
-
+    The purpose of this guide to answer common questions regarding userge
 
 ***
-0.**What is Userge?**
 
-Userge is a Powerful , Pluggable Telegram UserBot written in Python using Pyrogram.
+### 1. what is dualmode ?
 
-It comes with salient and descriptive features :-
+dual-mode = user mode + bot mode (don't setup if you don't want it)
 
-✮ Powerful and Very Useful built-in Plugins
+### 2. How to get all cmd list ?
 
-    –  Gdrive ( Team Drives Supported! )
+type `.help`
 
-    –  Zip / Unzip
+### 3. How can I use this command , bro what's the use of this cmd 🤔 ?
 
-    –  Telegram upload
-
-    –  Telegram download
-
-✮ Channel & Group log support
-
-✮ Database support
-
-✮ Build-in help support
-
-✮ Easy to Setup & Use
-
-✮ Easy to add / port Plugins *
-
-✮ Easy to write modules with the modified client *
-
-1.**what is dualmode?**
-
-  Ans:- dual-mode = user mode + bot mode (don't setup if you don't want it)
-
-2.**How to get all cmd list ?**
-
-Ans: type `.help`
-
-3.**How can I use this command , bro what's the use of this cmd 🤔**
-
-Ans:- Instead of asking Random users do .`help cmd`(the one which you need help) it will hardly take few seconds.
+Instead of asking Random users do .`help cmd`(the one which you need help) it will hardly take few seconds.
 
 Eg:- I  can't understand the function of Kang cmd , okay do `.help Kang`.
 
-4.**What is parent id/folder id in gdrive?**
+### 4. What is parent id/folder id in gdrive ?
 
 Tutorial by ([@KAKROT379](https://t.me/KAKROT379)) :-»⟩ how to get drive/folder perent id
 
@@ -70,40 +40,38 @@ This your TD parent id
 
 📌**It's just a demo , don't use the same I'd 😂😳**
 
-5.**what is bot mode** ?
+### 5. what is bot mode ?
 
-Ans:- you can use userge as bots similarly like rose bot and other bots.
+you can use userge as bots similarly like rose bot and other bots.
 
-6.**what is sudo** ?
+### 6. what is sudo ?
 
-Ans:- sudo means to give someone permission to use your userge Account
+sudo means to give someone permission to use your userge Account
 
-7.**how to enable sudo** ?
+### 7. how to enable sudo ?
 
-Ans:- `.help` sudo 🙄
+`.help` sudo 🙄
 
-8.**what is Dyno saver | what is `.die`**
+### 8. what is Dyno saver | what is `.die` ?
 
-Ans:- Dyno saver is basically turning your Dyno off by typing the cmd `.die` (ps:- you have to manually start it again , you can also use [@HK_heroku_BOT](https://t.me/HK_heroku_BOT) and [@yHerokuBot](https://t.me/yHerokuBot))
+Dyno saver is basically turning your Dyno off by typing the cmd `.die` (ps:- you have to manually start it again , you can also use [@HK_heroku_BOT](https://t.me/HK_heroku_BOT) and [@yHerokuBot](https://t.me/yHerokuBot))
 
-Tip :- > 🌞you can set timeout to turn your dyno off ,it will start to count when you went offline but if you come back online within that timeout, it will start to recount from beginning ,you can save huge amount of dyno hours using this🌞
+Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count when you went offline but if you come back online within that timeout, it will start to recount from beginning ,you can save huge amount of dyno hours using this🌞
 
-9.I.**how to active botmode?**
+### 9. how to ?
 
-Ans:- do `#botmode` in [usergeot](https://t.me/usergeot).
+1. **active botmode**
 
-II.How to add unofficial plugins?
+    do `#botmode` in [usergeot](https://t.me/usergeot).
 
-Ans:- do `#unofficialhelp` in usergeot
+2. **add unofficial plugins**
 
-III.How to get string?
+    do `#unofficialhelp` in usergeot
 
-Ans:- do `#string` in usergeot
+3. **get string**
 
-IV.How to setup userge?
+    do `#string` in usergeot
 
-Ans:- do `#usergeguide` and `#tutorial` in usergeot
+4. **setup userge**
 
-
-
-
+    do `#usergeguide` and `#tutorial` in usergeot

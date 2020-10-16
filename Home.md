@@ -1,50 +1,40 @@
-# Welcome to the Userge wiki!
+# Welcome to the Userge wiki !
 
-Feel free to Use UserGe, The UserBot 😎🤘
+    Here you will get interesting information related to UserGe 😚
 
-**Our Channel and Support Group:**
+---
 
-[*UserGe Update Channel*](https://t.me/theuserge)
+## What is Userge ?
 
-[*UserGe Support Group*](https://t.me/usergeot)
+Userge is a Powerful , Pluggable Telegram UserBot written in Python using Pyrogram.  
+It comes with salient and descriptive features :-
 
-Here you will get interesting information related to UserGe😚
--------------------------------------------------------------
-**What is UserGe?**
+* Powerful and Very Useful built-in Plugins
+  * Gdrive ( Team Drives Supported! )
+  * Zip / Unzip
+  * Telegram upload
+  * Telegram download
+* Channel & Group log support
+* Database support
+* Build-in help support
+* Easy to Setup & Use
+* Easy to add / port Plugins
+* Easy to write modules with the modified client
 
-Ans. <U>UserGe is a Powerful , Pluggable Telegram UserBot written in Python using Pyrogram.
+---
 
-*It comes with salient and descriptive features* :-
+## Table Of Contents
 
-✮ *Powerful and Very Useful built-in Plugins*
+1. [Examples](https://github.com/UsergeTeam/Userge/wiki/Examples)
+2. [Faq](https://github.com/UsergeTeam/Userge/wiki/Faq)
+3. [Decorators](https://github.com/UsergeTeam/Userge/wiki/Decorators)
 
-–  *Gdrive ( Team Drives Supported! )*
+---
 
-–  *Zip / Unzip*
+## Updates, Support & Testings
 
-–  *Telegram upload*
+* [Update Channel 📢](https://t.me/theuserge)
+* [Support Group 👥](https://t.me/usergeot)
+* [Spam Group 🏃‍♂️](https://t.me/usergespam)
 
-–  *Telegram download*
-✮ *Channel & Group log support*
-
-✮ *Database support*
-
-✮ *Build-in help support*
-
-✮ *Easy to Setup & Use*
-
-✮ *Easy to add / port Plugins* 
-
-✮ *Easy to write modules with the modified client*
- 
-------------------------------------------------------------
-
-# Table Of Contents 
-
-1.[*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
-
-2.[*Faq*](https://github.com/UsergeTeam/Userge/wiki/Faq)
-
-3.[*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators) 
-
-
+---

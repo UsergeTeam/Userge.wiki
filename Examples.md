@@ -1,4 +1,4 @@
-# Example Command
+## Example Command
 
 ```python
 from userge import userge, Message
@@ -10,7 +10,7 @@ async def test_cmd(message: Message):
    # some other stuff
 ```
 
-# Example Filter
+## Example Filter
 
 ```python
 from userge import userge, Message, filters
