@@ -41,8 +41,10 @@ It comes with salient and descriptive features :-
 
 # Table Of Contents 
 
-1.[Examples](https://github.com/UsergeTeam/Userge/wiki/Examples)
+1.[*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
 
-2.[Faq](https://github.com/UsergeTeam/Userge/wiki/Faq)
+2.[*Faq*](https://github.com/UsergeTeam/Userge/wiki/Faq)
+
+3.[*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators) 
 
 
