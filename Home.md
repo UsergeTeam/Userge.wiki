@@ -1,5 +1,5 @@
 # Welcome to the Userge wiki!
-
+![userge logo](https://imgur.com/download/Inyeb1S)
 Feel free to Use UserGe, The UserBot 😎🤘
 
 Here you will get interesting information related to UserGe😚
@@ -39,4 +39,4 @@ It comes with salient and descriptive features :-
 
 2.[Faq](https://github.com/UsergeTeam/Userge/wiki/Faq)
 
-![userge logo](https://imgur.com/download/Inyeb1S)
+
