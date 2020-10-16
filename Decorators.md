@@ -51,4 +51,4 @@ _Decorator for handling message containing command text and custom flags or comm
 * `prefix: str` => _Set a custom prefix to detect flags in a message. `[default: '-']`_
 * `del_pre: bool` => _Pass `True` to get a `dict` of flags without prefix. `[default: False]`_
 
-> ###### `[*]`: works only if command is allowed to be triggered by sudo users via `addscmd`
+> ###### `[*]`: _works only if command is allowed to be triggered by sudo users via `addscmd`_
