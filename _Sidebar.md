@@ -1,4 +1,4 @@
-# **Contributers**
+# **Deemed Writers**
 
 1.[*Rking32*](https://t.me/rking_32) ([*GitHub*](https://github.com/rking32))
 
