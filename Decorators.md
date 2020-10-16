@@ -30,7 +30,7 @@ _Decorator for handling message containing command text and prefix._
   * `group: int` => _The [group](https://docs.pyrogram.org/topics/more-on-updates#handler-groups) identifier of callable function. `[default: 0]`_
   * `name: str` => _A name for your command. `[default: '']`_
   * `trigger: str` => _A custom trigger for your command. Useful when you want commands to be triggered only by some specific triggers only. `[default: Config.CMD_TRIGGER]`_
-  * `filter_me: bool` => _Specify who can access this command. If `False` everyone can access this command else if `True` only userbot owner and sudo-users[*](https://github.com/UsergeTeam/Userge/wiki/_new#-works-only-if-command-is-allowed-to-be-triggered-by-sudo-users-via-addscmd) can access this command. `[default: True]`_
+  * `filter_me: bool` => _Specify who can access this command. If `False` everyone can access this command else if `True` only userbot owner and sudo-users[*](https://github.com/UsergeTeam/Userge/wiki/Decorators#-works-only-if-command-is-allowed-to-be-triggered-by-sudo-users-via-addscmd) can access this command. `[default: True]`_
   * `allow_private: bool` => _Specify if your command should work in private chats or not. `[default: True]`_
   * `allow_bots: bool` => _Specify if your command is intended to work for bots chats. `[default: True]`_
   * `allow_groups: bool` => _Specify if your command works in group chats. `[default: True]`_
