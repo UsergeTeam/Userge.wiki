@@ -8,29 +8,29 @@
 
 <u>[UserGe](https://github.com/usergeteam/userge) is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram).</u>
 
-It comes with salient and descriptive features :-
+*It comes with salient and descriptive features* :-
 
-✮ Powerful and Very Useful built-in Plugins
+ ✮ *Powerful and Very Useful built-in Plugins*
     
-**`–  Gdrive ( Team Drives Supported! )`**
+ ✮  *Gdrive ( Team Drives Supported! )`*
    
- **`–  Zip / Unzip`**
+ ✮ *Zip / Unzip*
    
- **`–  Telegram upload`**
+ ✮    *Telegram upload*
    
- **`–  Telegram download`**
+ ✮    *Telegram download*
 
-✮ Channel & Group log support
+ ✮ *Channel & Group log support*
 
-✮ Database support
+✮ *Database support*
 
-✮ Build-in help support
+✮ *Build-in help support*
 
-✮ Easy to Setup & Use
+✮ *Easy to Setup & Use*
 
-✮ Easy to add / port Plugins 
+✮ *Easy to add / port Plugins* 
 
-✮ Easy to write modules with the modified client 
+✮ *Easy to write modules with the modified client* 
 
 
 
