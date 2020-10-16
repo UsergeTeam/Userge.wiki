@@ -4,7 +4,7 @@
 
 ***
 
-### 1. what is dualmode ?
+### 1. What is dualmode ?
 
 dual-mode = user mode + bot mode (don't setup if you don't want it)
 
@@ -40,25 +40,25 @@ This your TD parent id
 
 📌**It's just a demo , don't use the same I'd 😂😳**
 
-### 5. what is bot mode ?
+### 5. What is bot mode ?
 
 you can use userge as bots similarly like rose bot and other bots.
 
-### 6. what is sudo ?
+### 6. What is sudo ?
 
 sudo means to give someone permission to use your userge Account
 
-### 7. how to enable sudo ?
+### 7. How to enable sudo ?
 
 `.help` sudo 🙄
 
-### 8. what is Dyno saver | what is `.die` ?
+### 8. What is Dyno saver | what is `.die` ?
 
 Dyno saver is basically turning your Dyno off by typing the cmd `.die` (ps:- you have to manually start it again , you can also use [@HK_heroku_BOT](https://t.me/HK_heroku_BOT) and [@yHerokuBot](https://t.me/yHerokuBot))
 
 Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count when you went offline but if you come back online within that timeout, it will start to recount from beginning ,you can save huge amount of dyno hours using this🌞
 
-### 9. how to ?
+### 9. How to ?
 
 1. **active botmode**
 
