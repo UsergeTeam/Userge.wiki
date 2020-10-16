@@ -1,6 +1,6 @@
 # Welcome to the Userge wiki !
 
-    Here you will get interesting information related to UserGe 😚 test
+    Here you will get interesting information related to UserGe
 
 ---
 
