@@ -1,6 +1,12 @@
 # Welcome to the Userge wiki!
-![userge logo](https://imgur.com/download/Inyeb1S)
+
 Feel free to Use UserGe, The UserBot 😎🤘
+
+**Our Channel and Support Group:**
+
+[UserGe Update Channel](https://t.me/theuserge)
+
+[UserGe Support Group](https://t.me/usergeot)
 
 Here you will get interesting information related to UserGe😚
 -------------------------------------------------------------
