@@ -4,7 +4,7 @@ Feel free to Use UserGe, The UserBot 😎🤘
 
 Here you will get interesting information related to UserGe😚
 -------------------------------------------------------------
-*What is UserGe*?
+**What is UserGe?**
 
 Ans. UserGe is a Powerful , Pluggable Telegram UserBot written in Python using Pyrogram.
 
