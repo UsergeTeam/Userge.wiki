@@ -4,9 +4,9 @@ Feel free to Use UserGe, The UserBot 😎🤘
 
 **Our Channel and Support Group:**
 
-[UserGe Update Channel](https://t.me/theuserge)
+[*UserGe Update Channel*](https://t.me/theuserge)
 
-[UserGe Support Group](https://t.me/usergeot)
+[*UserGe Support Group*](https://t.me/usergeot)
 
 Here you will get interesting information related to UserGe😚
 -------------------------------------------------------------
