@@ -23,7 +23,7 @@ _Decorator for handling message containing command text and custom flags or comm
     * `examples: str | list`-> _a example on how to use your command (a list containing examples is also supported)_ [`[Example]`](https://github.com/UsergeTeam/Userge/blob/b068461bd9a35d3ad28d5c484aabb29d55996705/userge/plugins/misc/utube.py#L29) [`[Example]`](https://github.com/UsergeTeam/Userge/blob/beta/userge/plugins/fun/carbon.py#L31)
     * `others: str`-> _additional note that you would like to give_ [`[Example]`](https://github.com/UsergeTeam/Userge/blob/b068461bd9a35d3ad28d5c484aabb29d55996705/userge/plugins/misc/utube.py#L30)
     * `wild card: str | dict | list`-> _this can be used to give customised title and description other than above defaults._ **Syntax**: _`the title you want to declare should be key of dictionary and value should be a string, or another dictionary or a list.`_ [`[Example]`](https://github.com/UsergeTeam/Userge/blob/beta/userge/plugins/fun/carbon.py#L34)
-    > **`{tr}`**: This option can be used in usage or examples to replace default `.` prefix of command trigger with custom user defined `Config.CMD_TRIGGER`
+    > **`{tr}`**: **This option can be used in usage or examples to replace default `.` prefix of command trigger with custom user defined `Config.CMD_TRIGGER`**
 
 ~ $ ~ [**Optional**] ~ $ ~
 
@@ -36,7 +36,7 @@ _Decorator for handling message containing command text and custom flags or comm
 * `allow_groups: bool` => _Specify if your command works in group chats. `[default: True]`_
 * `allow_channels: bool` => _Specify if your command works in channels. `[default: True]`
 
-> `All above allow_* keyword arguments are simply provided to prohibit specific chat type to ensure proper functioning of your callable function.`
+> **All above `allow_*` keyword arguments are simply provided to prohibit specific chat type to ensure proper functioning of your callable function.**
 
 * `only_admins: bool` => _Specify if your command (i.e. callable function) needs admin privileges in current chat (groups or channel) to be used. `[default: False]`_
 * `allow_via_bot: bool` => _Userge supports bot account session too. And since due to some Telegram Restrictions bots can't trigger some API calls, and in order to avoid BotMethodInvaild error this argument can be passed as `True` to prohibit command execution if client is set to bot. `[default: True]`_
