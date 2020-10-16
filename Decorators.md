@@ -4,7 +4,7 @@ In addition to available [`Pyrogram Decorators`](https://docs.pyrogram.org/api/d
 
 
 ## `@userge.on_cmd`
-_Decorator for handling message containing command text and prefix._
+_Decorator for handling message containing command text and custom flags or command prefixes._
 
   ### Parameters:
 
