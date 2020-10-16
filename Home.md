@@ -44,10 +44,5 @@
 
 ---
 
-## Updates, Support & Testings
 
-* [*Update Channel 📢*](https://t.me/theuserge)
-* [*Support Group 👥*](https://t.me/usergeot)
-* [*Spam Group 🏃‍♂️*](https://t.me/usergespam)
 
----
