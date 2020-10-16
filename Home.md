@@ -6,7 +6,7 @@
 
 ## What is Userge ?
 
-<u>Userge is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram).</u>
+<u>[UserGe](https://github.com/usergeteam/userge) is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram).</u>
 
 It comes with salient and descriptive features :-
 
