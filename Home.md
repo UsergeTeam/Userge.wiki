@@ -35,10 +35,10 @@
 ---
 
 ## Table Of Contents
-
-1. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
-2. [*Faq*](https://github.com/UsergeTeam/Userge/wiki/Faq)
-3. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
+1. [*Config-Vars][https://github.com/UsergeTeam/Userge/wiki/Config-Vars]
+2. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
+3. [*Faq*](https://github.com/UsergeTeam/Userge/wiki/Faq)
+4. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
 
 ---
 
