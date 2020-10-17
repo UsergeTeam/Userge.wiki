@@ -15,3 +15,5 @@ Ans. *Config vars are basically the variables for the userbot you have to set, y
 4.**DATABASE_URL**
 
 5.**LOG_CHANNEL_ID** 
+
+**For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)**
