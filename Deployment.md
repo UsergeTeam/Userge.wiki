@@ -175,3 +175,7 @@ OR
 *Seventh var is* **DOWN_PATH**
 
 *Set name to your working directory*
+
+*Eighth var is* **PREFERRED_LANGUAGE**
+
+*Your Languge ( ex: if english => 'en' )*
