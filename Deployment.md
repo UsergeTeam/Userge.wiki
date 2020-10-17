@@ -162,4 +162,16 @@ OR
 
 15.**Boom! You have got your client id and client secret👇👇**
 
-![](https://telegra.ph/file/b7b01299c2dfc019936bf.jpg) 
+![](https://telegra.ph/file/b7b01299c2dfc019936bf.jpg)
+
+*Fifth var is* **G_DRIVE_IS_TD**
+
+*Set it to True if your drive is TEAMDRIVE*
+
+*Sixth Var is* **G_DRIVE_INDEX_LINK** 
+
+*Enter your index link here if you want a sharable link for your drive files*
+
+*Seventh var is* **DOWN_PATH**
+
+*Set name to your working directory*
