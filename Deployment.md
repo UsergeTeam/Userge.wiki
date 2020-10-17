@@ -104,3 +104,24 @@ OR
 *Second var is* **WORKERS** 
 
 *set the number of workers count you want, default are 4*
+
+*Third and Fourth vars are* **G_DRIVE_CLIENT_ID** *and*
+**G_DRIVE_CLIENT_SECRET**
+
+*These vars are used for gdrive features*
+
+**So let's start getting values of these vars**
+
+1.**Go to https://console.developers.google.com/**
+
+2.**Sign in with your Google account**
+
+3.**You will see a dashboard like this👇👇** 
+![](https://telegra.ph/file/2763b33134d486925ee4c.jpg) 
+
+4.**Search for Drive API and enable it**
+
+5.**Then click on create project👇👇**
+
+![](https://telegra.ph/file/cdc2b1ff2c4a7316b3c9e.jpg) 
+
