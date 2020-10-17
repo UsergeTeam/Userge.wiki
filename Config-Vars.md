@@ -18,3 +18,15 @@ Ans. *Config vars are basically the variables for the userbot you have to set, y
 ## How to get values of these mandatory vars?
 
 Ans. *I'm going to show you guys how to get values of these mandatory vars?*
+
+*So first two vars are* **API_ID** *and* **API_HASH**
+
+*Let's start getting these vars values*
+
+1.**Go to my.telegram.org then enter your phone number with your country code.**
+
+2.**After you are logged in click on** ***Api Development Tools***.
+
+3.**Enter Anything as app name and app short name, enter my.telegram.org in url section**
+
+4.**Boom! You have got your API_ID and API_HASH.**
