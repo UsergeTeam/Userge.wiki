@@ -1,8 +1,13 @@
-## What Are Config Vars? 
+# Deployment
 
-Ans. *Config vars are basically the variables for the userbot you have to set, you have to set the mandatory vars and you can leave non mandatory and add them later.* 
+## Quick Start
 
-## Mandatory Vars
+#### What Are Config Vars? 
+
+*Config vars are basically the variables which configures or modifies userbot's settings for functions which are the basic necessities of plugins.You have to set the proper mandatory vars to make It functional and to start basic features of bot.*<br>
+*You can leave non mandatory vars for now and can add them later.*
+
+#### Mandatory Vars
 *UserGe has 4 mandatory vars and these are:*
 
 1.**API_ID**
@@ -15,7 +20,7 @@ Ans. *Config vars are basically the variables for the userbot you have to set, y
 
 **For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)**
 
-## How to get values of these mandatory vars?
+#### How to get values of these mandatory vars?
 
 Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 
