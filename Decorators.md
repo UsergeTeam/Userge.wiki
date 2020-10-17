@@ -52,3 +52,79 @@ _Decorator for handling message containing command text and custom flags or comm
 * `del_pre: bool` => _Pass `True` to get a `dict` of flags without prefix. `[default: False]`_
 
 > ###### `[*]`: _works only if command is allowed to be triggered by sudo users via `addscmd`_
+
+### Examples:
+Here, we will be explaining how to use `on_cmd` briefly with some example which will try to cover almost all above mentioned parameters.
+
+Firstly import `userge` client to your program as `on_cmd` can be accessed as an attribute of `userge` client.
+```python
+from userge import userge
+```
+
+Now we have imported userge client. For example let's make a echo command that will take an input and send it back to current chat.
+```python
+from userge import userge, Message
+
+
+@userge.on_cmd("echo", about={
+    'header': "Echo",
+    'description': "Just give me some text and i will send it back",
+    'usage': '{tr}echo [some text]',
+    'examples': '{tr}echo Hi'})
+async def echo(message: Message):  # Message is just for type hinting 
+    text = message.input_str
+    if text:
+        await userge.send_message(message.chat.id, text)
+    else:
+        await message.edit("Give some text")
+```
+**Point to Remember**:
+* Unlike pyrogram decorators, userge decorators return only one positional argument i.e `Message`. Just in case you want to use client methods you can either directly access them via imported `userge` (*as shown in above example*) **OR** use `client` attribute of modified `Message` class of userge (*as shown below*)
+```python
+await message.client.send_message(message.chat.id, text)
+# using message.client is recommended as userge support dual client (i.e user client and bot client)
+# by using this method it ensures that correct client makes request to API
+```
+
+Let's say, now we need our command to take input from replied message when a specific flag is passed then,
+```python
+from userge import userge, Message
+
+
+@userge.on_cmd("echo", about={
+    'header': "Echo",
+    'description': "Give any text i will repeat it",
+    'flags': {'-r': "I will take text from replied message if u send command with this flag"},
+    'usage': "{tr}echo [flag (optional)]",
+    'examples': ['{tr}echo Hi', '{tr}echo -r']})
+async def echo(message: Message):
+    text = message.input_str
+    if '-r' in message.flags and message.reply_to_message:
+        text = message.reply_to_message.text
+    # ... rest of the code for echo.
+```
+However, now we want following modification in `echo` command:
+* *It should work only in goups.*
+* *Can only be triggered by `>` prefix.*
+* *Change `-` flag prefix to `*`.*
+* *Anyone can use this command*.
+
+To do this all we need to do is take the same code and alter some parameters,
+
+```python
+# skipping to decorator 
+@userge.on_cmd("echo", about={"header": "Echo"  # and so on ...
+    },
+    # To make it work only in groups we will have to disable channels, bot and private chats. 
+    allow_private=False, allow_channels=False, allow_bots=False,
+    # now to change trigger prefix
+    trigger='>',
+    # change flag prefix
+    prefix='*',
+    # allow all users to trigger command
+    filter_me=False)
+async def echo(message: Message):
+    # ... rest of the code
+```
+
+That's all for `userge.on_cmd` for more Examples check out our Plugins in main repo or unofficial plugins repo
