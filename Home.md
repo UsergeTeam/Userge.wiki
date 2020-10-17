@@ -39,6 +39,8 @@
 1. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
 2. [*Faq*](https://github.com/UsergeTeam/Userge/wiki/Faq)
 3. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
+4.[*Config Vars*]
+(https://github.com/UsergeTeam/Userge/wiki/Config-Vars)
 
 ---
 
