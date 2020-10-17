@@ -59,8 +59,11 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 **You will see an access panel and select allow access from anywhere👇👇**
 ![This](https://telegra.ph/file/8229e06fc38c87e8880ff.jpg)
 
-**Them click Confirm and wait for sometime till it gets done.**
+**Then click Confirm and wait for sometime till it gets done.**
 
 7.**After done click on clusters again**👇👇
 
 ![This](https://telegra.ph/file/751706c4dc096843ff06c.jpg)
+
+8.**Then click on connect👇👇**
+![This](https://telegra.ph/file/83c30132c4fc2b639f669.jpg)
