@@ -1,6 +1,4 @@
-## **A FAQ by [Cooldude69](https://t.me/juznem)**
-
-    The purpose of this page to answer common questions regarding userge
+   The purpose of this page to answer common questions regarding userge
 
 ***
 
