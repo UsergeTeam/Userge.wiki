@@ -155,3 +155,11 @@ OR
 13.**Select QAuth Client id👇👇**
 
 ![](https://telegra.ph/file/998ef37a6f1602a68f94d.jpg) 
+
+14.**Select desktop app and enter the name then click create👇👇**
+
+![](https://telegra.ph/file/b9f4a0114c61432de3d3f.jpg) 
+
+15.**Boom! You have got your client id and client secret👇👇**
+
+![](https://telegra.ph/file/b7b01299c2dfc019936bf.jpg) 
