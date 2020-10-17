@@ -125,3 +125,15 @@ OR
 
 ![](https://telegra.ph/file/cdc2b1ff2c4a7316b3c9e.jpg) 
 
+6.**Write anything as name👇👇**
+
+![](https://telegra.ph/file/96e2a696183ea51f0e886.jpg) 
+**Click create👆👆**
+
+7.**Click Create credentials👇👇**
+
+![](https://telegra.ph/file/e22bef29e3fff8e752760.jpg) 
+
+8.**Click QAuth consent screen👇👇**
+
+![](https://telegra.ph/file/a582c16d9c8d24a2846b7.jpg) 
