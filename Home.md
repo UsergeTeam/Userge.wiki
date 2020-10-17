@@ -37,8 +37,8 @@
 ---
 
 ## Table Of Contents
-1. [*Deployment*](https://github.com/UsergeTeam/Userge/wiki/Deployment)
-2. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
+1. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
+2. [*Deployment*](https://github.com/UsergeTeam/Userge/wiki/Deployment)
 3. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
 4. [*FAQs*](https://github.com/UsergeTeam/Userge/wiki/FAQs)
 5. [*Custom-Logos*](https://github.com/UsergeTeam/Userge/wiki/Custom--Logos)
