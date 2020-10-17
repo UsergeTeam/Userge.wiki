@@ -51,3 +51,12 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 5.![This](
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 **You have to wait for sometime at this page☝️☝️.**
+
+6.**After done click on network access👇👇**
+
+![This](https://telegra.ph/file/015a4446592b0ec20a834.jpg)
+
+**You will see an access panel and select allow access from anywhere👇👇**
+![This](https://telegra.ph/file/8229e06fc38c87e8880ff.jpg)
+
+**Them click Confirm and wait for sometime till it gets done.**
