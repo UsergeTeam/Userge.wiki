@@ -35,7 +35,7 @@
 ---
 
 ## Table Of Contents
-1. [*Config-Vars][https://github.com/UsergeTeam/Userge/wiki/Config-Vars]
+1. [*Config-Vars*](https://github.com/UsergeTeam/Userge/wiki/Config-Vars)
 2. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
 3. [*Faq*](https://github.com/UsergeTeam/Userge/wiki/Faq)
 4. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
