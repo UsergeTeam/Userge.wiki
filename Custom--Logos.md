@@ -2,3 +2,6 @@
 ### ✮Logos can be static / animated & will be uploaded here along with credits.
 ### ✮Best picks will be used on "userge offical platforms".
 
+1) by hemu. <div align="center">
+<img src="https://media.giphy.com/media/m0H1niCYHI7adYFkfg/giphy.gif" alt="Userge Userbot"/>
+</div>
