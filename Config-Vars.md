@@ -30,3 +30,9 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 3.**Enter Anything as app name and app short name, enter my.telegram.org in url section**
 
 4.**Boom! You have got your API_ID and API_HASH.**
+
+*So next var is* **DATABASE_URL**
+
+*Let's start getting this var value*
+
+1.**First Go to cloud.mongodb.com then sign up there.**
