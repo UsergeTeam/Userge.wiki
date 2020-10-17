@@ -56,7 +56,7 @@
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 **You have to wait for sometime at this page☝️☝️.**
 
-6.**After done click on network access👇👇**
+5.**After done click on network access👇👇**
 
 ![This](https://telegra.ph/file/015a4446592b0ec20a834.jpg)
 
@@ -65,18 +65,18 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 
 **Then click Confirm and wait for sometime till it gets done.**
 
-7.**After done click on clusters again**👇👇
+6.**After done click on clusters again**👇👇
 
 ![This](https://telegra.ph/file/751706c4dc096843ff06c.jpg)
 
-8.**Then click on connect👇👇**
+7.**Then click on connect👇👇**
 ![This](https://telegra.ph/file/83c30132c4fc2b639f669.jpg)
 
-9.**Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
+8.**Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
 
-10.**then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
+9.**then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
 
-11.**Cool you have got your DATABASE_URL**
+10.**Cool you have got your DATABASE_URL**
 
 *So next var is* **LOG_CHANNEL_ID**
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
