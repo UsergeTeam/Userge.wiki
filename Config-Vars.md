@@ -37,8 +37,10 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 
 1.**First Go to cloud.mongodb.com then sign up there.**
 
-2.**You will see an option Build a Cluster** 👇👇
-
+2.**You will see an option Build a Cluster Click there** 👇👇
 ![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
 
-3.**Click There**
+3.**Then you will see Plan selecting section, i have shown it below**👇👇
+![This](https://telegra.ph/file/714afabd905531eedc275.jpg)
+**Select free shared cluster plan.**
+
