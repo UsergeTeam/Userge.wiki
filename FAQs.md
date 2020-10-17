@@ -195,7 +195,7 @@ I will divide this answer in parts and try to answer the common problems in orde
 
 **1.How to download any link and upload it in Telegram?**
 
-see post on 18(I have showed it with index link but it works with any link ) 
+see post on 18(I have shown it with index link but it works with any link ) 
 
 **2.How to upload a Telegram media/direct link/pdf file/image/videos...ect to gdrive ?**
 
@@ -242,7 +242,7 @@ Now,
 
 `!upload downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P`
 
-**The example is showed with a rar file but all file types supported like zip,tar etc.**
+**The example is shown with a rar file but all file types supported like zip,tar etc.**
 
 ## 24. How to add media in custom pm permit?
 
