@@ -36,3 +36,9 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 *Let's start getting this var value*
 
 1.**First Go to cloud.mongodb.com then sign up there.**
+
+2.**You will see an option Build a Cluster** 👇👇
+
+![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
+
+3.**Click There**
