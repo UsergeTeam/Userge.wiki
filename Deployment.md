@@ -52,7 +52,7 @@
 ![This](https://telegra.ph/file/69b46491ca2143438bc19.jpg)
 **Then click create cluster.**
 
-5.![This](
+![This](
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 **You have to wait for sometime at this page☝️☝️.**
 
