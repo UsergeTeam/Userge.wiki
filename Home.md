@@ -1,6 +1,4 @@
-<div align="center">
-<img src="https://media.giphy.com/media/s9Tu9ROTTTZkw0RULj/giphy.gif" alt="Userge Userbot"/>
-</div>
+![](https://media.giphy.com/media/s9Tu9ROTTTZkw0RULj/giphy.gif)
 
 # Welcome to the Userge wiki !
 
