@@ -83,11 +83,11 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 
  `[Getting Channel ID]`
   You can get Channel ID by following methods:
-   * Add @MissRose_bot and send /id.
+   * Add `@MissRose_bot` and send `/id`.
 
 OR
 
-   * Send a message to Channel and click on that message » Select **Copy Link** » message link will look like this `https://t.me/22441677554/5 (https://t.me/{channel_id}/{message_id})` copy channel_id (i.e. `22441677554`) » add -100 in starting of copied channel_id and paste it in vars. `[Example LOG ID: -10022441677554]`
+   * Send a message to Channel and click on that message » Select **Copy Link** » message link will look like this `https://t.me/22441677554/5 (https://t.me/{channel_id}/{message_id})` copy channel_id (i.e. `22441677554`) » add `-100` in starting of copied channel_id and paste it in vars. `[Example LOG ID: -10022441677554]`
 ---
 ## Non-Mandatory Vars
  
