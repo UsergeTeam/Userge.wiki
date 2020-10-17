@@ -89,5 +89,7 @@ OR
 ---
 
 ## Non-Mandatory Vars
-
  
+*UserGe has many non-mandatory vars which are used for extra features*
+
+**For a list of all the mandatory and non-mandatory vars** **Go to** [**list**](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)
