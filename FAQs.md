@@ -18,7 +18,7 @@ Eg:- I  can't understand the function of Kang cmd , okay do `.help Kang`.
 
 ### 4. What is parent id/folder id in gdrive ?
 
-Tutorial by ([@KAKROT379](https://t.me/KAKROT379)) :-»⟩ how to get drive/folder perent id
+how to get drive/folder parent id:-
 
 Go to drive.google.com open an folder that u want to add somewhere,Observe url.
 
@@ -119,7 +119,7 @@ It's kinda a Restriction by TELEGRAM , if u make requests in bulk to telegram se
 
 ## 15. What is spamwatch?
 
-It's a federation in rose bot, which happens to use and develop a userbot named kantek to ban possible spam bots using their logs 😕😕SpamWatch api have 3 levels . Normal users can only fetch ban info whereas those with higher lvl can add bans in SpamWatch 🤔. (By [Peru](https://t.me/PhycoNinja13b) )
+It's a federation in rose bot, which happens to use and develop a userbot named kantek to ban possible spam bots using their logs 😕😕SpamWatch api have 3 levels . Normal users can only fetch ban info whereas those with higher lvl can add bans in SpamWatch 🤔.
 
 ## 16.How to set your own custom media for .alive?
 
