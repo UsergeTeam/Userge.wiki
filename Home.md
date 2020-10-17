@@ -1,6 +1,6 @@
 ![Userge-gif](https://media.giphy.com/media/s9Tu9ROTTTZkw0RULj/giphy.gif)
 
-# Welcome to the Userge wiki !
+# Welcome to the Userge Wiki !
 
     Here you will get interesting information related to UserGe.
 
@@ -28,11 +28,11 @@
 
  ✮*Easy to Setup & Use*
 
- ✮*Easy to add / port Plugins* 
+ ✮<i>Easy to add / port Plugins*</i>
 
- ✮*Easy to write modules with the modified client* 
+ ✮<i>Easy to write modules with the modified client*</i>
 
-
+><b>* : Moderate level of python required like data-types, functions, iterators, async/await syntaxes, some modules and libraries like pyrogram, requests, os, aiohttp, etc</b>
 
 ---
 
