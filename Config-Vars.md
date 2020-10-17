@@ -3,16 +3,14 @@
 Ans. *Config vars are basically the variables for the userbot you have to set, you have to set the mandotary vars and you can leave non mandatory and add them later.* 
 
 ## Mandotary Vars
-*UserGe has 5 mandotary vars and these are:*
+*UserGe has 4 mandotary vars and these are:*
 
 1.**API_ID**
 
 2.**API_HASH**
 
-3.**HU_STRING_SESSION**
+3.**DATABASE_URL**
 
-4.**DATABASE_URL**
-
-5.**LOG_CHANNEL_ID** 
+4.**LOG_CHANNEL_ID** 
 
 **For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)**
