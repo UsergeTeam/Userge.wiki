@@ -47,3 +47,7 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 4.**You will see region and server section, select all this shown below👇👇**
 ![This](https://telegra.ph/file/69b46491ca2143438bc19.jpg)
 **Then click create cluster.**
+
+5.![This](
+https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
+**You have to wait for sometime at this page☝️☝️.**
