@@ -75,3 +75,53 @@ Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count wh
 4. **setup userge**
 
     do `#usergeguide` and `#tutorial` in usergeot
+
+## 10. If you want help menu as button or want fancy button menu like this 👇
+![This](https://telegra.ph/file/38c3f2e49844401abfbbe.jpg)
+
+Then use userge as bot i.e botmode. 
+
+After setting up userge as bot then do this 👇
+
+![This](https://telegra.ph/file/00749e7bb67b36c168e51.jpg)
+
+Then click on main menu 👆, also make sure 👇
+
+![This](https://telegra.ph/file/16a099e25ca28647d6662.jpg)
+
+11.## How to add a button to a note?/Create custom buttons?
+
+suppose i m adding a button with a caption "hello" button name- testing and site- www.google.com here is its pattern.
+hello [test][buttonurl:www.google.com]
+`just add it to note now..`
+
+12.## How to setup Lydia ?
+
+   [Lydia help](https://t.me/UnofficialPluginsHelp/55)
+
+13)  what is floodwait?
+Ans:- it's kinda a Restriction by TELEGRAM , if u make requests in bulk to telegram servers they restrict you from sending more requests
+📌Mainly happens when you use same session string in many bots
+14) how to setup deezloader
+Ans:- deezloader setup guide
+15) what is spamwatch?
+Ans :- 🥱it's a federation in rose bot, which happens to use and develop a userbot named kantek to ban possible spam bots using their alogs 😕😕SpamWatch api have 3 lvls afik. Normal users can only fetch ban info whereas those with higher lvl can add bans in SpamWatch 🤔.  (by Peru) 
+16) How to change alive gif?
+set your own custom media for .alive or   you can disable it by putting value 'nothing'   
+Accepted formats for the Value of "ALIVE_MEDIA"
+I) a link to message: https://t.me/theuserge/8   
+II) chat and message id separated by |: -1005545442|84565   
+ALIVE_MEDIA="Value"(So what is the "Value " , I think I already mentioned that above you dumb)
+🙈Easy way :-  .setvar ALIVE_MEDIA link
+17) How to download videos from YouTube using userge ?
+Ans :- ytdl is the cmd 
+i) how to download videos?
+Ans:- .ytdl [link]
+Eg:- 
+.ytdl https://youtu.be/M4T_BJvFqkc
+ii) how to download YouTube as MP3 and upload to Telegram 🥺?
+Ans:- .ytdl -m -t [link] , the link will upload the mp3
+Eg:- 
+.ytdl -m -t https://youtu.be/M4T_BJvFqkc
+
+For more detailed cmds type .help ytdl 
