@@ -79,7 +79,7 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 
  `[Getting Channel ID]`
   You can get Channel ID by following methods:
-   * Add @MissRose_bot and sent /id.
+   * Add @MissRose_bot and send /id.
 
 OR
 
