@@ -7,7 +7,7 @@
 
 3.[*Phyco-Ninja*](https://t.me/PhycoNinja13b) ([*GitHub*](https://github.com/Phyco-Ninja))
 
-4.[*Pahul*](https://t.me/its_Pahul)
+4.[*ItsPahul*](https://t.me/its_Pahul)
 ([*GitHub*](https://github.com/Pahul124))
 
 5.[*Hemu* ](https://t.me/Not_so_dank)
