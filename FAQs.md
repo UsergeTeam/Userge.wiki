@@ -1,4 +1,6 @@
-   `The purpose of this page to answer common questions regarding userge`
+   
+
+`The purpose of this page to answer common questions regarding userge`
 
 ***
 
@@ -148,3 +150,110 @@ Eg:-
 `.ytdl -m -t https://youtu.be/M4T_BJvFqkc`
 
 For more detailed cmds type` .help ytdl`
+
+## 18.what are index link? 
+
+index links are direct shareable links for drive files, you can use that to share context of gdrive without making the file public.(not only gdrive but other cloud storage also ) (click here to get list of index links )
+
+📌Also if you want to know how to upload gdrive files to Telegram then answer is index link only . Use the index link of the file and paste it in any upload bot and you will get that file.
+You can also use userge (`!download` and `!upload` )
+
+Eg for userge :- 
+`!download[index link]`
+![This](https://telegra.ph/file/198178745f79f9617e99d.jpg)
+`Then !upload downloads/Death.Note.S01E01.10bit.720p.BRrip.English.Audio.x265-[AKJ].mkv`
+
+## 19.How to send secret message in userge bot ?
+
+📌note that you will need to userge as bot i.e botmode
+Process
+
+## 20. What's the purpose of Worker VAR?
+
+Same as workers of building construction, More the workers , more it will handle, But it consumes dyno too
+
+## 21. How to clear download path?
+  
+ `.dclear`
+
+## 22. How to stop autopic?
+    
+Do `.autopic` once again
+
+## 23. How to use upload and download feature of userge properly ?
+
+I will divide this answer in parts and try to answer the common problems in order :
+
+**1.How to download any link and upload it in Telegram?**
+
+see post on 18(I have showed it with index link but it works with any link ) 
+
+**2.How to upload a Telegram media/direct link/pdf file/image/videos...ect to gdrive ?**
+
+(*Remember the examples are of different link and you might have a different link but process is always same*) 
+
+Example: (example is for link , For Telegram media/pdfs/images/video, reply it with .download cmd )
+
+`.download link` 
+
+`Downloaded to downloads/AnimeKayo_Uzaki_chan_wa_Asobitai!_Ep_10_720p_Eng_Sub_HEVC_Marshall.mkv in 39 seconds`
+
+Then do, 
+
+`.gup` 
+
+`downloads/AnimeKayo_Uzaki_chan_wa_Asobitai!_Ep_10_720p_Eng_Sub_HEVC_Marshall.mkv` 
+
+**And the file will be uploaded to Gdrive**
+
+**3.How to unrar a rar drive file and upload it back to gdrive or upload in Telegram?**
+
+(*Remember the examples are of different link and you might have a different link but process is always same*) 
+
+Example:-
+
+`.gdown the drive link` 
+
+`downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P.rar `
+**(you can see the .rar at last which says that the drive file is a rar )**
+
+
+After this ,
+ 
+`!unpack downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P.rar`
+
+`unpacked downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P.rar into downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P in 28 seconds. `
+
+Now,
+ 
+`.gup downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P `
+**(if you wanna upload this unrared files back to TD)**
+
+**To upload in Telegram:-**
+
+`!upload downloads/[Kusonime] Manusia Satu Pukulan Musim 2 720P`
+
+**The example is showed with a rar file but all file types supported like zip,tar etc.**
+
+## 24. How to add media in custom pm permit?
+
+Before continuing with steps let me explain it  briefly. 
+
+logic:- look , userge itself have no such feature for now to set a media(gif,,video,image whtever) in your custom pm permit. but you can do it  via embeding your media link in any word(you may already have seen those blue text containing link in them,..just like that) of your custom pm permit. Telegram will show preview of such direct links , so user will able to see that media on telegram itself without actually opening the link.
+
+Steps to do so-
+
+1. reply to any video,gif,image with .telegraph via using userge. it will upload media and give you telegraph link of your media , copy that link.
+
+2. Now,write your custom pm message.(whatever you want to write.)
+
+3. select any word in your message(it can be any word or just even a dot at last)
+
+4. after selecting , click three dots at your right>click create link >paste your link there. 
+
+5. now just write `.setpmmsg` before this whole message and send it anywhere.
+
+done, now it will show that media (via preview) along with your custom pm message. Also have a look on these images to get a better idea of how to do it.
+
+[Images](https://telegra.ph/media-in-pmPermit-10-16) 
+
