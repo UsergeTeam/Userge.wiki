@@ -89,11 +89,64 @@ Then click on main menu 👆, also make sure 👇
 
 ![This](https://telegra.ph/file/16a099e25ca28647d6662.jpg)
 
-11.## How to add a button to a note?/Create custom buttons?
+## 11. How to add a button to a note?/Create custom buttons?
 
-suppose i m adding a button with a caption "hello" button name- testing and site- www.google.com here is its pattern.
-hello [test][buttonurl:www.google.com]
-`just add it to note now..`
+Suppose i am adding a button with a, 
 
-12.## How to setup Lydia ?
+caption `"hello"` 
 
+button name- `testing`
+
+website- `www.google.com` 
+
+So here is its pattern:-
+
+`hello [test][buttonurl:www.google.com]`
+
+just add it to note now..
+
+## 12. how to setup Lydia ?
+    
+[Lydia help](https://t.me/UnofficialPluginsHelp/55)
+
+## 13. What is floodwait?
+
+It's kinda a Restriction by TELEGRAM , if u make requests in bulk to telegram servers they restrict you from sending more requests
+
+📌Mainly happens when you use same session string in many bots
+
+## 14. How to setup deezloader?
+    
+[Deezloader Setup guide](https://t.me/UnofficialPluginsHelp/4)
+
+## 15. What is spamwatch?
+
+It's a federation in rose bot, which happens to use and develop a userbot named kantek to ban possible spam bots using their logs 😕😕SpamWatch api have 3 levels . Normal users can only fetch ban info whereas those with higher lvl can add bans in SpamWatch 🤔. (By [Peru](https://t.me/PhycoNinja13b) )
+
+## 16.How to set your own custom media for .alive?
+
+.`setvar ALIVE_MEDIA link` (the link should be a link to message)
+
+Example :
+
+.setvar ALIVE_MEDIA `https://t.me/theuserge/8`   
+
+## 17. How to use YouTube cmd of userge properly?
+
+**1. how to download videos?**
+    
+   `.ytdl [link]`
+
+Eg:- 
+
+`.ytdl https://youtu.be/M4T_BJvFqkc`
+
+**2. how to download YouTube as MP3 and upload to Telegram?**
+
+ `.ytdl -m -t [link] , the link will upload the mp3`
+
+Eg:- 
+
+`.ytdl -m -t https://youtu.be/M4T_BJvFqkc`
+
+For more detailed cmds type` .help ytdl`
