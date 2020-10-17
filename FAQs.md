@@ -263,3 +263,28 @@ Steps to do so-
 5. now just write `.setpmmsg` before this whole message and send it anywhere.
 
 done, now it will show that media (via preview) along with your custom pm message. Also have a look on these [Images](https://telegra.ph/media-in-pmPermit-10-16) to get a better idea of how to do it.
+
+## 25. How to delete all profile pic of your Telegram Account?
+
+   `.delpfp <count>`
+
+## 26. How to use spam watch api?
+
+`.antispam` if u want auto ban of spammers. 
+
+`.info` u wanna chek if someone is banned in SpamWatch or CAS
+
+## 27. How to update userbot?
+
+`.update -beta -pull -push`
+Or
+
+`.update -master -pull -push`
+
+**(Beta and master are two different branches , use anyone you like )**
+
+## 28. How to know dyno usage?
+
+    `.usage`
+
+
