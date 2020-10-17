@@ -60,3 +60,7 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 ![This](https://telegra.ph/file/8229e06fc38c87e8880ff.jpg)
 
 **Them click Confirm and wait for sometime till it gets done.**
+
+7.**After done click on clusters again**👇👇
+
+![This](https://telegra.ph/file/751706c4dc096843ff06c.jpg)
