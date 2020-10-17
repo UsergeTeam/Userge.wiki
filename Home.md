@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://media.giphy.com/media/s9Tu9ROTTTZkw0RULj/giphy.gif" alt="Userge Userbot"/>
+</div>
+
 # Welcome to the Userge wiki !
 
     Here you will get interesting information related to UserGe
