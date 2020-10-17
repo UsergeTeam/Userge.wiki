@@ -137,3 +137,21 @@ OR
 8.**Click QAuth consent screen👇👇**
 
 ![](https://telegra.ph/file/a582c16d9c8d24a2846b7.jpg) 
+
+9.**Select external and click create👇👇**
+
+![](https://telegra.ph/file/dec4a53a721811c35086e.jpg) 
+
+10.**Enter anything as application name then click save**
+
+11.**Then you will see a dashboard like this👇👇**
+
+![](https://telegra.ph/file/e3a3faa84eae7de5a20cd.jpg) 
+
+12.**Click credentials👇👇**
+
+![](https://telegra.ph/file/283fd1bee4c070d81a65d.jpg) 
+
+13.**Select QAuth Client id👇👇**
+
+![](https://telegra.ph/file/998ef37a6f1602a68f94d.jpg) 
