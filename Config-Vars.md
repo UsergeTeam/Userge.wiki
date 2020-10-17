@@ -72,7 +72,7 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 
 10.**then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
 
-11.**cool you have got your DATABASE_URL**
+11.**Cool you have got your DATABASE_URL**
 
 *So next var is* **LOG_CHANNEL_ID**
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
@@ -93,3 +93,13 @@ OR
 *UserGe has many non-mandatory vars which are used for extra features*
 
 **For a list of all the mandatory and non-mandatory vars** **Go to** [**list**](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)
+
+*So i have already shown you guys how to get the values of mandatory vars*, *now it is time to show you guys how to get values of non-mandatory vars*
+
+*So first var is* **LOAD_UNOFFICIAL_PLUGINS** 
+
+*Set the value to True if you like to use unofficial plugins*
+
+*Second var is* **WORKERS** 
+
+*set the number of workers count you want, default are 4*
