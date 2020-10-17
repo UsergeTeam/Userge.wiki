@@ -16,10 +16,8 @@
    
  `- Zip / Unzip`
    
- `- Telegram upload`
+ `- Telegram upload / download`
    
- `- Telegram download`
-
  ✮*Channel & Group log support*
 
  ✮*Database support*
