@@ -23,7 +23,7 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 
 *Let's start getting these vars values*
 
-1.**Go to my.telegram.org then enter your phone number with your country code.**
+1.**Go to** [my.telegram.org](https://my.telegramorg) **then enter your phone number with your country code.**
 
 2.**After you are logged in click on** ***Api Development Tools***.
 
@@ -35,7 +35,7 @@ Ans. *I'm going to show you guys how to get values of these mandatory vars?*
 
 *Let's start getting this var value*
 
-1.**First Go to cloud.mongodb.com then sign up there.**
+1.**First Go to** [cloud.mongodb.com](https://cloud.mongodb.com) **then sign up there.**
 
 2.**You will see an option Build a Cluster Click there** 👇👇
 ![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
@@ -73,3 +73,6 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 10.**then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
 
 11.**cool you have got your DATABASE_URL**
+
+*So next var is* **LOG_CHANNEL_ID**
+*for this just make a new channel on telegram and get id of that channel and put it in the value along with -*
