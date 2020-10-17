@@ -166,7 +166,16 @@ Eg for userge :-
 ## 19.How to send secret message in userge bot ?
 
 📌note that you will need to userge as bot i.e botmode
-Process
+
+![Secret msg ](https://telegra.ph/file/6f064b70cecd420d2dcdf.jpg)
+1. Type your bot username.
+2. Type Username or user_id, which you wanna send Msg.
+3. then add this symbol -
+4. Type Msg you want say in private.
+5. Then add this symbol :
+
+
+you will see a Inline Query to Send Msg to a user, click on it.
 
 ## 20. What's the purpose of Worker VAR?
 
