@@ -75,6 +75,14 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 11.**cool you have got your DATABASE_URL**
 
 *So next var is* **LOG_CHANNEL_ID**
-*for this just make a new channel on telegram and get id of that channel and put it in the value along with -*
+*for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
+
+ `[Getting Channel ID]`
+  You can get Channel ID by following methods:
+   * Add @MissRose_bot and sent /id.
+
+OR
+
+   * Send a message to Channel and click on that message » Select **Copy Link** » message link will look like this `https://t.me/22441677554/5 (https://t.me/{channel_id}/{message_id})` copy channel_id (i.e. `22441677554`) » add -100 in starting of copied channel_id and paste it in vars. `[Example LOG ID: -10022441677554]`
 
 ## All the mandatory vars are filled :)
