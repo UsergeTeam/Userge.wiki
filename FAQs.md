@@ -262,5 +262,4 @@ Steps to do so-
 
 5. now just write `.setpmmsg` before this whole message and send it anywhere.
 
-done, now it will show that media (via preview) along with your custom pm message. Also have a look on these images to get a better idea of how to do it. [Images](https://telegra.ph/media-in-pmPermit-10-16) 
-
+done, now it will show that media (via preview) along with your custom pm message. Also have a look on these [Images](https://telegra.ph/media-in-pmPermit-10-16) to get a better idea of how to do it.
