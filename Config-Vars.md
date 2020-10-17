@@ -76,3 +76,5 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 
 *So next var is* **LOG_CHANNEL_ID**
 *for this just make a new channel on telegram and get id of that channel and put it in the value along with -*
+
+## All the mandatory vars are filled :)
