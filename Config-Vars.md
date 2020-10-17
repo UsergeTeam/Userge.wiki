@@ -71,3 +71,5 @@ https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 9.**Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
 
 10.**then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
+
+11.**cool you have got your DATABASE_URL**
