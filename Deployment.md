@@ -20,7 +20,7 @@
 
 **For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)**
 
-####I'm going to show you guys how to get values of these mandatory vars.
+Now we going to know how to get values of these mandatory vars.
 
 1. *First two vars are* **API_ID** *and* **API_HASH**
 
