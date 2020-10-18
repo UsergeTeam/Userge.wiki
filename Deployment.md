@@ -10,41 +10,41 @@
 #### Mandatory Vars
 *UserGe has 4 mandatory vars and these are:*
 
-1.**API_ID**
+1. **API_ID**
 
-2.**API_HASH**
+2. **API_HASH**
 
-3.**DATABASE_URL**
+3. **DATABASE_URL**
 
-4.**LOG_CHANNEL_ID** 
+4. **LOG_CHANNEL_ID** 
 
 **For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)**
 
 ####I'm going to show you guys how to get values of these mandatory vars.
 
-1.*First two vars are* **API_ID** *and* **API_HASH**
+1. *First two vars are* **API_ID** *and* **API_HASH**
 
-a)**Go to** [my.telegram.org](https://my.telegramorg) **then enter your phone number with your country code.**
+a) **Go to** [my.telegram.org](https://my.telegramorg) **then enter your phone number with your country code.**
 
-b)**After you are logged in click on** ***Api Development Tools***.
+b) **After you are logged in click on** ***Api Development Tools***.
 
-c)**Enter Anything as app name and app short name, enter my.telegram.org in url section**
+c) **Enter Anything as app name and app short name, enter my.telegram.org in url section**
 
 **Boom! You have got your API_ID and API_HASH.**
 
 
-2.*Next var is* **DATABASE_URL**
+2. *Next var is* **DATABASE_URL**
 
-a)**First Go to** [cloud.mongodb.com](https://cloud.mongodb.com) **then sign up there.**
+a) **First Go to** [cloud.mongodb.com](https://cloud.mongodb.com) **then sign up there.**
 
-b)**You will see an option Build a Cluster Click there** 👇👇
+b) **You will see an option Build a Cluster Click there** 👇👇
 ![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
 
-c)**Then you will see Plan selecting section, i have shown it below**👇👇
+c) **Then you will see Plan selecting section, i have shown it below**👇👇
 ![This](https://telegra.ph/file/714afabd905531eedc275.jpg)
 **Select free shared cluster plan.**
 
-d)**You will see region and server section, select all this shown below👇👇**
+d) **You will see region and server section, select all this shown below👇👇**
 ![This](https://telegra.ph/file/69b46491ca2143438bc19.jpg)
 **Then click create cluster.**
 
@@ -52,7 +52,7 @@ d)**You will see region and server section, select all this shown below👇👇*
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 **You have to wait for sometime at this page☝️☝️.**
 
-e)**After done click on network access👇👇**
+e) **After done click on network access👇👇**
 
 ![This](https://telegra.ph/file/015a4446592b0ec20a834.jpg)
 
@@ -65,14 +65,14 @@ f)**After done click on clusters again**👇👇
 
 ![This](https://telegra.ph/file/751706c4dc096843ff06c.jpg)
 
-g)**Then click on connect👇👇**
+g) **Then click on connect👇👇**
 ![This](https://telegra.ph/file/83c30132c4fc2b639f669.jpg)
 
-h)**Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
+h) **Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
 
-i)**then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
+i) **then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
 
-j)**Cool you have got your DATABASE_URL**
+j) **Cool you have got your DATABASE_URL**
 
 3.*Next var is* **LOG_CHANNEL_ID**
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
@@ -93,66 +93,66 @@ OR
 
  *Now gonna show you how to get values of non-mandatory vars*
 
-1.*first var is* **LOAD_UNOFFICIAL_PLUGINS** 
+1. *first var is* **LOAD_UNOFFICIAL_PLUGINS** 
 
 *Set the value to True if you like to use unofficial plugins*
 
-2.*Second var is* **WORKERS** 
+2. *Second var is* **WORKERS** 
 
 *set the number of workers count you want, default are 4*
 
-3.*Next vars are* **G_DRIVE_CLIENT_ID** *and*
+3. *Next vars are* **G_DRIVE_CLIENT_ID** *and*
 **G_DRIVE_CLIENT_SECRET**
 
 *These vars are used for gdrive features*
 
 **So let's start getting values of these vars**
 
-a)**Go to https://console.developers.google.com/**
+a) **Go to https://console.developers.google.com/**
 
-b)**Sign in with your Google account**
+b) **Sign in with your Google account**
 
-c)**You will see a dashboard like this👇👇** 
+c) **You will see a dashboard like this👇👇** 
 ![](https://telegra.ph/file/2763b33134d486925ee4c.jpg) 
 
-d)**Search for Drive API and enable it**
+d) **Search for Drive API and enable it**
 
-e)**Then click on create project👇👇**
+e) **Then click on create project👇👇**
 
 ![](https://telegra.ph/file/cdc2b1ff2c4a7316b3c9e.jpg) 
 
-f)**Write anything as name👇👇**
+f) **Write anything as name👇👇**
 
 ![](https://telegra.ph/file/96e2a696183ea51f0e886.jpg) 
 **Click create👆👆**
 
-g)**Click Create credentials👇👇**
+g) **Click Create credentials👇👇**
 
 ![](https://telegra.ph/file/e22bef29e3fff8e752760.jpg) 
 
-h)**Click QAuth consent screen👇👇**
+h) **Click QAuth consent screen👇👇**
 
 ![](https://telegra.ph/file/a582c16d9c8d24a2846b7.jpg) 
 
-i)**Select external and click create👇👇**
+i) **Select external and click create👇👇**
 
 ![](https://telegra.ph/file/dec4a53a721811c35086e.jpg) 
 
-j)**Enter anything as application name then click save**
+j) **Enter anything as application name then click save**
 
 **Then you will see a dashboard like this👇👇**
 
 ![](https://telegra.ph/file/e3a3faa84eae7de5a20cd.jpg) 
 
-k)**Click credentials👇👇**
+k) **Click credentials👇👇**
 
 ![](https://telegra.ph/file/283fd1bee4c070d81a65d.jpg) 
 
-l)**Select QAuth Client id👇👇**
+l) **Select QAuth Client id👇👇**
 
 ![](https://telegra.ph/file/998ef37a6f1602a68f94d.jpg) 
 
-m)**Select desktop app and enter the name then click create👇👇**
+m) **Select desktop app and enter the name then click create👇👇**
 
 ![](https://telegra.ph/file/b9f4a0114c61432de3d3f.jpg) 
 
@@ -160,18 +160,18 @@ m)**Select desktop app and enter the name then click create👇👇**
 
 ![](https://telegra.ph/file/b7b01299c2dfc019936bf.jpg)
 
-4.*Next var is* **G_DRIVE_IS_TD**
+4. *Next var is* **G_DRIVE_IS_TD**
 
 *Set it to True if your drive is TEAMDRIVE*
 
-5.*Next Var is* **G_DRIVE_INDEX_LINK** 
+5. *Next Var is* **G_DRIVE_INDEX_LINK** 
 
 *Enter your index link here if you want a sharable link for your drive files*
 
-6.*Next var is* **DOWN_PATH**
+6. *Next var is* **DOWN_PATH**
 
 *Set name to your working directory*
 
-7.*Next var is* **PREFERRED_LANGUAGE**
+7. *Next var is* **PREFERRED_LANGUAGE**
 
 *Your Languge ( ex: if english => 'en' )*
