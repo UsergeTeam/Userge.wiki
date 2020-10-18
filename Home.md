@@ -15,12 +15,13 @@
 *It comes with salient and descriptive features* :-
 
  ✮ *Powerful and Very Useful built-in Plugins*
-    
-    `- Gdrive ( Team Drives Supported! )`
+
+`- Gdrive ( Team Drives Supported! )`
    
-    `- Zip / Unzip`
-   
-    `- Telegram upload / download`
+
+`- Zip / Unzip`
+ 
+`- Telegram upload / download`
    
  ✮*Channel & Group log support*
 
