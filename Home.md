@@ -16,12 +16,12 @@
 
  ✮ *Powerful and Very Useful built-in Plugins*
 
-`- Gdrive ( Team Drives Supported! )`
+* `Gdrive ( Team Drives Supported! )`
    
 
-`- Zip / Unzip`
+* `Zip / Unzip`
  
-`- Telegram upload / download`
+* `Telegram upload / download`
    
  ✮*Channel & Group log support*
 
