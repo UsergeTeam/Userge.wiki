@@ -52,7 +52,7 @@ d) **You will see region and server section, select all this shown below👇👇
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 **You have to wait for sometime at this page☝️☝️.**
 
-e) **After done click on network access(can see under option under security section of above image)👇👇**
+e) **After done click on network access(can see option under security section of above image)👇👇**
 
 **You will see an access panel and select allow access from anywhere👇👇**
 ![This](https://telegra.ph/file/8229e06fc38c87e8880ff.jpg)
