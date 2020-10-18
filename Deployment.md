@@ -198,7 +198,7 @@ c) **Check your email inbox which you entered, you will get a confirmation mail 
 
 **So let's start getting value of this var**
 
-a) **Go to** [**http://eepurl.com/bOLOcf**] **and sign up**
+a) **Go to** [**http://eepurl.com/bOLOcf**](http://eepurl.com/bOLOcf) **and sign up**
 
 b) **After that follow instructions given below in the image👇👇**
 
