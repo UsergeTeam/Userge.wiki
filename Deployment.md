@@ -234,3 +234,64 @@ d) **You have got your api key :) 👇👇**
 
 ![](https://telegra.ph/file/7225b7fd50ec647a2481d.jpg) 
 
+13. *Next var is* **REMOVE_BG_API_KEY**
+
+**This API is used for the removing background from image (removebg) module**
+
+**So let's start getting value of this var**
+
+a) **Go to** [**https://www.remove.bg/api**](https://www.remove.bg/api) 
+
+b) **Click on Get API key👇👇**
+
+![](https://telegra.ph/file/6c874a5f9fc5c499446c0.jpg) 
+
+c) **Click on Tools and API👇👇**
+
+![](https://telegra.ph/file/426ccb3423eadde40009c.jpg) 
+
+d) **Select API integration and click on API Docs👇👇**
+
+![](https://telegra.ph/file/c307e1150338db0247b66.jpg) 
+
+e) **Click Get API key👇👇**
+
+![](https://telegra.ph/file/6c874a5f9fc5c499446c0.jpg) 
+
+f) **Click show👇👇**
+
+![](https://telegra.ph/file/33758118d1a20b9f69203.jpg) 
+
+**Boom! You have got your api key**
+
+14. *Next var is* **G_DRIVE_PARENT_ID**
+
+**We need to enter the gdrive folder id for drive feature**
+
+**So let's start getting value of this var**
+
+
+a) **Go to [**drive.google.com**](drive.google.com) open the folder that u want to add ,Observe url.**
+
+## For Folder Id
+
+**https://drive.google.com/folderview?id=12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v** 
+
+**12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v**
+*This is ur folder's parent id*
+
+## For TD(team Drive) id 
+
+**https://drive.google.com/drive/mobile/folders/0AFU0CuwgEOaWUj9PVb?sort=13&direction=a**
+
+**0AFU0CuwgEOaWUj9PVb** *This your TD parent id*
+
+*📌It's just a demo , don't use the same Id 😂😳*
+
+15. *Next var is* **CMD_TRIGGER**
+
+**set command prefix**
+
+16. *Next var is* **SUDO_TRIGGER**
+
+**set command prefix for SUDO users**
