@@ -24,7 +24,7 @@ Now we going to know how to get values of these mandatory vars.
 
 1. *First two vars are* **API_ID** *and* **API_HASH**
 
-a) **Go to** [my.telegram.org](https://my.telegramorg) **then enter your phone number with your country code.**
+a) **Go to** [**my.telegram.org**](https://my.telegramorg) **then enter your phone number with your country code.**
 
 b) **After you are logged in click on** ***Api Development Tools***.
 
@@ -35,7 +35,7 @@ c) **Enter Anything as app name and app short name, enter my.telegram.org in url
 
 2. *Next var is* **DATABASE_URL**
 
-a) **First Go to** [cloud.mongodb.com](https://cloud.mongodb.com) **then sign up there.**
+a) **First Go to** [**cloud.mongodb.com**](https://cloud.mongodb.com) **then sign up there.**
 
 b) **You will see an option Build a Cluster Click there** 👇👇
 ![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
@@ -108,7 +108,7 @@ OR
 
 **So let's start getting values of these vars**
 
-a) **Go to https://console.developers.google.com/**
+a) **Go to [https://console.developers.google.com/](https://console.developers.google.com/)**
 
 b) **Sign in with your Google account**
 
@@ -175,3 +175,19 @@ m) **Select desktop app and enter the name then click create👇👇**
 7. *Next var is* **PREFERRED_LANGUAGE**
 
 *Your Languge ( ex: if english => 'en' )*
+
+8. *Next var is* **CURRENCY_API**
+
+*It is used for currency converter & exchange rate plugin*
+
+**So let's start getting value of this var**
+
+a) **Click on get your free api key👇👇**
+
+![](https://telegra.ph/file/ab0b4ce9e84355717d7cb.jpg)
+
+b) **Enter your email, Fill the captcha and click get your free api key👇👇**
+
+![](https://telegra.ph/file/08d143dbd9ed128d82a32.jpg)
+
+c) **Check your email inbox which you entered, you will get a confirmation mail with your api key, confirm your email and you can use your api key**
