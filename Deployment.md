@@ -190,7 +190,7 @@ c) **Check your email inbox which you entered, you will get a confirmation mail 
 
 9. *Next var is* **OCR_SPACE_API_KEY**
 
-**It is used for reading text from images (OCR) plugin**
+**It is used for reading text from images (OCR) module**
 
 **So let's start getting value of this var**
 
@@ -201,3 +201,36 @@ b) **After that follow instructions given below in the image👇👇**
 ![](https://telegra.ph/file/4acadf356632fa10e27be.jpg) 
 
 **Done you have got your OCR_SPACE_API_KEY**
+
+10. *Next var is* **WEATHER_DEFCITY** 
+
+**add default city for weather, eg- Delhi, India**
+
+11. *Next var is* **SPAM_WATCH_API**
+
+**It bans the spamwatch banned users in the groups wherever you are admin**
+
+**Get SpamWatch API from [**@SpamWatch**](https://t.me/spamwatch) in Telegram**
+
+12. *Next var is* **OPEN_WEATHER_MAP**
+
+**You need to get Weather API From** [**https://openweathermap.org/**](https://openweathermap.org/) 
+
+**So let's start getting value of this var**
+
+a) **You will see a dashboard like this after going to website, Click on API👇👇**
+
+![](https://telegra.ph/file/1df0ca4a74c759f162d38.jpg) 
+
+b) **Click on sign up and sign up there👇👇**
+
+![](https://telegra.ph/file/fad561412fa58ae5f6884.jpg) 
+
+c) **After Signing up Click on API keys👇👇**
+
+![](https://telegra.ph/file/67ff0730fe26eb7d5f36b.jpg) 
+
+d) **You have got your api key :) 👇👇**
+
+![](https://telegra.ph/file/7225b7fd50ec647a2481d.jpg) 
+
