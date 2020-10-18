@@ -295,3 +295,50 @@ a) **Go to [**drive.google.com**](drive.google.com) open the folder that u want 
 16. *Next var is* **SUDO_TRIGGER**
 
 **set command prefix for SUDO users**
+
+17. *Next var is* **UPSTREAM_REPO**
+
+**Set the value of this to https://github.com/UsergeTeam/Userge**
+
+18. *Next var is* **FINISHED_PROGRESS_STR**
+
+**single character for finished progress**
+
+19. *Next var is* **UNFINISHED_PROGRESS_STR**
+
+**single character for unfinished progress**
+
+20. *Next var is* **CUSTOM_PACK_NAME**
+
+** You can add custom name for your sticker pack**
+
+21. *Next var is* **ALIVE_MEDIA**
+
+**set your own custom media for .alive or   you can disable it by putting value 'nothing'   
+Accepted formats for the Value of "ALIVE_MEDIA"
+I) a link to message: https://t.me/theuserge/8   
+II) chat and message id separated by |: -1005545442|84565**
+
+   
+22. *Next var is* **INSTA_ID**
+
+**It is required for private post downloader**
+
+**Enter your Instagram username**
+
+23. *Next var is* **INSTA_PASS**
+
+**It is also required for private post downloader**
+
+**enter your Instagram password**
+
+## Only if you are using Heroku 
+
+24. *var is* **HEROKU_API_KEY**
+
+**get it from http://dashboard.heroku.com/account**
+
+25. *Next var is* **HEROKU_APP_NAME**
+
+**Enter given app name to the heroku app**
+
