@@ -191,3 +191,17 @@ b) **Enter your email, Fill the captcha and click get your free api key👇👇*
 ![](https://telegra.ph/file/08d143dbd9ed128d82a32.jpg)
 
 c) **Check your email inbox which you entered, you will get a confirmation mail with your api key, confirm your email and you can use your api key**
+
+9. *Next var is* **OCR_SPACE_API_KEY**
+
+**It is used for reading text from images (OCR) plugin**
+
+**So let's start getting value of this var**
+
+a) **Go to** [**http://eepurl.com/bOLOcf**] **and sign up**
+
+b) **After that follow instructions given below in the image👇👇**
+
+![](https://telegra.ph/file/4acadf356632fa10e27be.jpg) 
+
+**Done you have got your OCR_SPACE_API_KEY**
