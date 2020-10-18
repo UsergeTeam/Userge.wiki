@@ -1,8 +1,10 @@
 ![Userge-gif](https://media.giphy.com/media/s9Tu9ROTTTZkw0RULj/giphy.gif)
 
-# Welcome to the Userge Wiki !
+# Welcome to the Userge Wiki 
 
-    Here you will get interesting information related to UserGe.
+  <pre>
+<B><i>Hello wonderer! , Here is the way to start your journey to make your Telegram account automated with userge</b></i>
+</pre>
 
 ---
 
@@ -14,11 +16,11 @@
 
  ✮ *Powerful and Very Useful built-in Plugins*
     
- `- Gdrive ( Team Drives Supported! )`
+    `- Gdrive ( Team Drives Supported! )`
    
- `- Zip / Unzip`
+    `- Zip / Unzip`
    
- `- Telegram upload / download`
+    `- Telegram upload / download`
    
  ✮*Channel & Group log support*
 
