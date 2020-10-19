@@ -388,10 +388,27 @@ II) chat and message id separated by |: -1005545442|84565**
 
 ## UserGe modes
 
-1. ### User Mode
+### 1. User Mode
+ 
+**Use UserGe as a user**
 
 ### HU_STRING_SESSION
 
 **get this using** <code>[**https://GenUserGeString.usergeuserbot.repl.run**](https://GenUserGeString.usergeuserbot.repl.run)</code> **or by running bash genStr in heroku**
 
+### 2. Bot Mode
+
+**Use UserGe as a bot**
+
+### BOT_TOKEN and OWNER_ID
+
+**get BOT_TOKEN from** <code>[**@Botfather**](https://t.me/botfather)</code> **Telegram**
+
+**OWNER_ID= Your user id (not username) get it by running .ids**
+
+### 3. Dual mode
+
+**Use UserGe as both user and bot**
+
+**fill all USER MODE and BOT MODE vars**
 
