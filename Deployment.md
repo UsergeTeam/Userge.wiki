@@ -2,10 +2,10 @@
 
 ## <u>Page Reference 
 
-1. [_Config Vars_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#config-vars)
-2. [_Mandatory Vars_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#mandatory-vars)
-   * [_API_ID and API_HASH_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#1-api_id-and-api_hash)
-   * [_DATABASE_URL_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#2-database_url)
+1. [_Config Vars_](https://github.com/UsergeTeam/Userge/wiki/Deployment#config-vars)
+2. [_Mandatory Vars_](https://github.com/UsergeTeam/Userge/wiki/Deployment#mandatory-vars)
+   * [_API_ID and API_HASH_](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-api_id-and-api_hash)
+   * [_DATABASE_URL_](https://github.com/UsergeTeam/Userge/wiki/Deployment#2-database_url)
 
 
  
