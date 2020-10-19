@@ -1,79 +1,82 @@
 # Deployment
 
-## Table Of Contents
+## <u>Page Reference 
 
-1. **API_ID** *and* **API_HASH**  ([**Detailed Description**](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-first-two-vars-are-api_id-and-api_hash))
+1. [_Config Vars_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#config-vars)
+2. [_Mandatory Vars_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#mandatory-vars)
+   * [_API_ID and API_HASH_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#1-api_id-and-api_hash)
+   * [_DATABASE_URL_](https://github.com/UsergeTeam/Userge/wiki/Deployment/_edit#2-database_url)
 
 
  
 
-#### What Are Config Vars? 
+### <u>Config Vars
 
 *Config vars are basically the variables which configures or modifies userbot's settings for functions which are the basic necessities of plugins.You have to set the proper mandatory vars to make It functional and to start basic features of bot.*<br>
 *You can leave non mandatory vars for now and can add them later.*
 
-#### Mandatory Vars
+### <u>Mandatory Vars
 *UserGe has 4 mandatory vars and these are:*
 
-1. **API_ID**
+1. **API_ID** and **API_HASH**
 
-2. **API_HASH**
+2. **DATABASE_URL**
 
-3. **DATABASE_URL**
+3. **LOG_CHANNEL_ID** 
 
-4. **LOG_CHANNEL_ID** 
-
-**For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)**
-
-Now we going to know how to get values of these mandatory vars.
-
-### 1. First two vars are API_ID and API_HASH
-
-a) **Go to** [**my.telegram.org**](https://my.telegramorg) **then enter your phone number with your country code.**
-
-b) **After you are logged in click on** ***Api Development Tools***.
-
-c) **Enter Anything as app name and app short name, enter my.telegram.org in url section**
-
-**Boom! You have got your API_ID and API_HASH.**
+For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)<br>
 
 
- ### 2. Next var is DATABASE_URL
+_Now we going to get these values of mandatory vars._
 
-a) **First Go to** [**cloud.mongodb.com**](https://cloud.mongodb.com) **then sign up there.**
+#### 1. API_ID and API_HASH
 
-b) **You will see an option Build a Cluster Click there** 👇👇
+a) Go to <code>[**my.telegram.org**](https://my.telegram.org)</code> then enter your phone number with your country code.
+
+b) After you are logged in click on Api Development Tools.
+
+c) Enter Anything as app name and app short name, enter my.telegram.org in url section
+
+<U>**_Boom!_** You have got your **API_ID** and **API_HASH.**
+
+
+ #### 2. DATABASE_URL
+
+a) First Go to <code>[**cloud.mongodb.com**](https://cloud.mongodb.com)</code> then sign up there.
+
+b) You will see an option `Build a Cluster`
+Click there 👇👇
 ![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
 
-c) **Then you will see Plan selecting section, i have shown it below**👇👇
+c) Then you will see Plan selecting section, i have shown it below👇👇
 ![This](https://telegra.ph/file/714afabd905531eedc275.jpg)
-**Select free shared cluster plan.**
+_Select free shared cluster plan._
 
-d) **You will see region and server section, select all this shown below👇👇**
+d) You will see region and server section, select all this shown below👇👇
 ![This](https://telegra.ph/file/69b46491ca2143438bc19.jpg)
-**Then click create cluster.**
+_Then click create cluster._
 
 ![This](
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
-**You have to wait for sometime at this page☝️☝️.**
+_You have to wait for sometime at this page☝️☝️._
 
-e) **After done click on network access(can see option under security section of above image)**
+e) After done click on network access(can see option under security section of above image)
 
-**You will see an access panel and select allow access from anywhere👇👇**
+f) You will see an access panel and select allow access from anywhere👇👇
 ![This](https://telegra.ph/file/8229e06fc38c87e8880ff.jpg)
 
-**Then click Confirm and wait for sometime till it gets done.**
+g) Then click Confirm and wait for sometime till it gets done.
 
-f)**After done click on clusters again**
+h)**After done click on clusters again**
 
-g) **Then click on connect👇👇**
+i) **Then click on connect👇👇**
 ![This](https://telegra.ph/file/83c30132c4fc2b639f669.jpg)
 
-h) **Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
+j) Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.
 
-i) **then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
+k) Then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.
 
-j) **Cool you have got your DATABASE_URL**
+<U>_ **Cool!!** you have got your **DATABASE_URL**_
 
 ### 3. Next var is LOG_CHANNEL_ID
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
