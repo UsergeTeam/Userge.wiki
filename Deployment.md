@@ -26,12 +26,12 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 **Mandatory Vars-**
 (Minimum required vars needs to setup to make userbot functional.)
 
-1. [**API_ID** and **API_HASH**](https://github.com/UsergeTeam/Userge/wiki/Deployment/###1.-API_ID-and-API_HASH)
+1. [**API_ID** and **API_HASH**](https://github.com/UsergeTeam/Userge/wiki/Deployment/#1.-API_ID-and-API_HASH)
 
 
-2. [**DATABASE_URL**](https://github.com/UsergeTeam/Userge/wiki/Deployment/###-2.-DATABASE_URL)
+2. [**DATABASE_URL**](https://github.com/UsergeTeam/Userge/wiki/Deployment/#-2.-DATABASE_URL)
 
-3. [**LOG_CHANNEL_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment/###3.-LOG_CHANNEL_ID)
+3. [**LOG_CHANNEL_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment/#3.-LOG_CHANNEL_ID)
 
 
 ***
