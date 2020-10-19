@@ -39,8 +39,7 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 2. [**WORKERS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#2-workers)
 
-3. **G_DRIVE_CLIENT_ID** *&*
-**G_DRIVE_CLIENT_SECRET**
+3. [**G_DRIVE_CLIENT_ID** *&* **G_DRIVE_CLIENT_SECRET**](https://github.com/UsergeTeam/Userge/wiki/Deployment#3-g_drive_cleint_id-&-g_drive_client_secret)
 
 4. [**G_DRIVE_IS_TD**](https://github.com/UsergeTeam/Userge/wiki/Deployment#4-g_drive_is_td)
 
@@ -159,8 +158,7 @@ k) Then select connect to cluster method then select and select python3.6 or lat
 
 *set the number of workers count you want, default are 4*
 
-### 3. G_DRIVE_CLIENT_ID & 
-G_DRIVE_CLIENT_SECRET
+### 3. G_DRIVE_CLIENT_ID & G_DRIVE_CLIENT_SECRET
 
 *These vars are used for gdrive features*
 
