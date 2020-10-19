@@ -13,24 +13,29 @@ _DEPLOYING PART-_
 **WITH GIT , PYTHON & PIP**
  
 
+***
+
 ### <u>Config Vars
 
 *Config vars are basically the variables which configures or modifies userbot's settings for functions which are the basic necessities of plugins.You have to set the proper mandatory vars to make It functional and to start basic features of bot.*<br>
 *You can leave non mandatory vars for now and can add them later.*
 
-### <u>Mandatory Vars
-*UserGe has 4 mandatory vars and these are:*
+### LIST OF AVAIABLE VARS
+_CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
-1. **API_ID** and **API_HASH**
+**Mandatory Vars-**
+(Minimum required vars needs to setup to make userbot functional.)
 
-2. **DATABASE_URL**
-
-3. **LOG_CHANNEL_ID** 
-
-For complete VARS list along with description, [CHECKOUT](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)<br>
+1. [**API_ID** and **API_HASH**](https://github.com/UsergeTeam/Userge/wiki/Deployment/###1.-API_ID-and-API_HASH)
 
 
-_Now we going to get these values of mandatory vars._
+2. [**DATABASE_URL**](https://github.com/UsergeTeam/Userge/wiki/Deployment/###-2.-DATABASE_URL)
+
+3. [**LOG_CHANNEL_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment/###3.-LOG_CHANNEL_ID)
+
+
+***
+
 
 #### 1. API_ID and API_HASH
 
@@ -81,7 +86,7 @@ k) Then select connect to cluster method then select and select python3.6 or lat
 
 <U>_ **Cool!!** you have got your **DATABASE_URL**_
 
-### 3. Next var is LOG_CHANNEL_ID
+### 3. LOG_CHANNEL_ID
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
 
  `[Getting Channel ID]`
@@ -92,6 +97,7 @@ k) Then select connect to cluster method then select and select python3.6 or lat
 
    * Send a message to Channel and click on that message » Select **Copy Link** » message link will look like this `https://t.me/22441677554/5 (https://t.me/{channel_id}/{message_id})` copy channel_id (i.e. `22441677554`) » add `-100` in starting of copied channel_id and paste it in vars. `[Example LOG ID: -10022441677554]`
 ---
+
 ## Non-Mandatory Vars
  
 *UserGe has many non-mandatory vars which are used for extra features*
