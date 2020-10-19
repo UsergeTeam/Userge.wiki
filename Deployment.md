@@ -268,25 +268,9 @@ f) **Click show👇👇**
 
 **We need to enter the gdrive folder id for drive feature**
 
-**So let's start getting value of this var**
+**For a detailed guide for getting value is** [**Here**](https://github.com/UsergeTeam/Userge/wiki/FAQs#4-what-is-parent-idfolder-id-in-gdrive-)
 
 
-a) **Go to [**drive.google.com**](drive.google.com) open the folder that u want to add ,Observe url.**
-
-## For Folder Id
-
-**https://drive.google.com/folderview?id=12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v** 
-
-**12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v**
-*This is ur folder's parent id*
-
-## For TD(team Drive) id 
-
-**https://drive.google.com/drive/mobile/folders/0AFU0CuwgEOaWUj9PVb?sort=13&direction=a**
-
-**0AFU0CuwgEOaWUj9PVb** *This your TD parent id*
-
-*📌It's just a demo , don't use the same Id 😂😳*
 
 15. *Next var is* **CMD_TRIGGER**
 
@@ -310,7 +294,7 @@ a) **Go to [**drive.google.com**](drive.google.com) open the folder that u want 
 
 20. *Next var is* **CUSTOM_PACK_NAME**
 
-** You can add custom name for your sticker pack**
+**You can add custom name for your sticker pack**
 
 21. *Next var is* **ALIVE_MEDIA**
 
