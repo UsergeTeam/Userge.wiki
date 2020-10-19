@@ -35,16 +35,58 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 **Non-Mandatory Vars-***
 (UserGe has many non-mandatory vars which are used for extra features)
 
-1. **LOAD_UNOFFICIAL_PLUGINS**
+1. [**LOAD_UNOFFICIAL_PLUGINS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-load_unofficial_plugins)
 
-2. **WORKERS**
+2. [**WORKERS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#2-workers)
 
-3. **G_DRIVE_CLIENT_ID** *and*
+3. **G_DRIVE_CLIENT_ID** *&*
 **G_DRIVE_CLIENT_SECRET**
 
+4. [**G_DRIVE_IS_TD**](https://github.com/UsergeTeam/Userge/wiki/Deployment#4-g_drive_is_td)
+
+5. [**G_DRIVE_INDEX_LINK**](https://github.com/UsergeTeam/Userge/wiki/Deployment#5-g_drive_index_link)
+
+6. [**DOWN_PATH**](https://github.com/UsergeTeam/Userge/wiki/Deployment#6-down_path)
+
+7. [**PREFERRED_LANGUAGE**](https://github.com/UsergeTeam/Userge/wiki/Deployment#7-preferred_language)
+
+8. [**CURRENCY_API**](https://github.com/UsergeTeam/Userge/wiki/Deployment#8-currency_api)
+
+9. [**OCR_SPACE_API_KEY**](https://github.com/UsergeTeam/Userge/wiki/Deployment#9-ocr_space_api_key)
+
+10. [**WEATHER_DEFCITY**](https://github.com/UsergeTeam/Userge/wiki/Deployment#10-weather_defcity)
+
+11. [**SPAM_WATCH_API**](https://github.com/UsergeTeam/Userge/wiki/Deployment#11-spam_watch_api)
+
+12. [**OPEN_WEATHER_MAP**](https://github.com/UsergeTeam/Userge/wiki/Deployment#12-open_weather_map)
+
+13. [**REMOVE_BG_API_KEY**](https://github.com/UsergeTeam/Userge/wiki/Deployment#13-remove_bg_api_key)
+
+14. [**G_DRIVE_PARENT_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#14-g_drive_parent_id)
+
+15. [**CMD_TRIGGER**](https://github.com/UsergeTeam/Userge/wiki/Deployment#15-cmd_trigger)
+
+16. **SUDO_TRIGGER**
+
+17. **UPSTREAM_REPO**
+
+18. **FINISHED_PROGRESS_STR**
+
+19. **UNFINISHED_PROGRESS_STR**
+
+20. **CUSTOM_PACK_NAME**
+
+21. **ALIVE_MEDIA**
+
+22. **INSTA_ID**
+
+23. **INSTA_PASS**
+
+24. **HEROKU_API_KEY**
+
+25. **HEROKU_APP_NAME**
+
 ***
-
-
 
 #### 1. API_ID and API_HASH
 
