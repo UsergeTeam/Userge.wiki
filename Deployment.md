@@ -35,11 +35,11 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 **Non-Mandatory Vars-***
 (UserGe has many non-mandatory vars which are used for extra features)
 
-1. ***LOAD_UNOFFICIAL_PLUGINS***
+1. **LOAD_UNOFFICIAL_PLUGINS**
 
-2.***WORKERS***
+2. **WORKERS**
 
-3.**G_DRIVE_CLIENT_ID** *and*
+3. **G_DRIVE_CLIENT_ID** *and*
 **G_DRIVE_CLIENT_SECRET**
 
 ***
@@ -109,15 +109,15 @@ k) Then select connect to cluster method then select and select python3.6 or lat
 
 ## Non-Mandatory Vars
  
-1. *first var is* **LOAD_UNOFFICIAL_PLUGINS** 
+### 1. *first var is* **LOAD_UNOFFICIAL_PLUGINS** 
 
 *Set the value to True if you like to use unofficial plugins*
 
-2. *Second var is* **WORKERS** 
+### 2. *Second var is* **WORKERS** 
 
 *set the number of workers count you want, default are 4*
 
-3. *Next vars are* **G_DRIVE_CLIENT_ID** *and*
+### 3. *Next vars are* **G_DRIVE_CLIENT_ID** *and*
 **G_DRIVE_CLIENT_SECRET**
 
 *These vars are used for gdrive features*
@@ -176,23 +176,23 @@ m) **Select desktop app and enter the name then click create👇👇**
 
 ![](https://telegra.ph/file/b7b01299c2dfc019936bf.jpg)
 
-4. *Next var is* **G_DRIVE_IS_TD**
+### 4. *Next var is* **G_DRIVE_IS_TD**
 
 *Set it to True if your drive is TEAMDRIVE*
 
-5. *Next Var is* **G_DRIVE_INDEX_LINK** 
+### 5. *Next Var is* **G_DRIVE_INDEX_LINK** 
 
 *Enter your index link here if you want a sharable link for your drive files*
 
-6. *Next var is* **DOWN_PATH**
+### 6. *Next var is* **DOWN_PATH**
 
 *Set name to your working directory*
 
-7. *Next var is* **PREFERRED_LANGUAGE**
+### 7. *Next var is* **PREFERRED_LANGUAGE**
 
 *Your Languge ( ex: if english => 'en' )*
 
-8. *Next var is* **CURRENCY_API**
+### 8. *Next var is* **CURRENCY_API**
 
 *It is used for currency converter & exchange rate plugin*
 
@@ -208,7 +208,7 @@ b) **Enter your email, Fill the captcha and click get your free api key👇👇*
 
 c) **Check your email inbox which you entered, you will get a confirmation mail with your api key, confirm your email and you can use your api key**
 
-9. *Next var is* **OCR_SPACE_API_KEY**
+### 9. *Next var is* **OCR_SPACE_API_KEY**
 
 **It is used for reading text from images (OCR) module**
 
@@ -222,17 +222,17 @@ b) **After that follow instructions given below in the image👇👇**
 
 **Done you have got your OCR_SPACE_API_KEY**
 
-10. *Next var is* **WEATHER_DEFCITY** 
+### 10. *Next var is* **WEATHER_DEFCITY** 
 
 **add default city for weather, eg- Delhi, India**
 
-11. *Next var is* **SPAM_WATCH_API**
+### 11. *Next var is* **SPAM_WATCH_API**
 
 **It bans the spamwatch banned users in the groups wherever you are admin**
 
 **Get SpamWatch API from [**@SpamWatch**](https://t.me/spamwatch) in Telegram**
 
-12. *Next var is* **OPEN_WEATHER_MAP**
+### 12. *Next var is* **OPEN_WEATHER_MAP**
 
 **You need to get Weather API From** [**https://openweathermap.org/**](https://openweathermap.org/) 
 
@@ -254,7 +254,7 @@ d) **You have got your api key :) 👇👇**
 
 ![](https://telegra.ph/file/7225b7fd50ec647a2481d.jpg) 
 
-13. *Next var is* **REMOVE_BG_API_KEY**
+### 13. *Next var is* **REMOVE_BG_API_KEY**
 
 **This API is used for the removing background from image (removebg) module**
 
@@ -284,7 +284,7 @@ f) **Click show👇👇**
 
 **Boom! You have got your api key**
 
-14. *Next var is* **G_DRIVE_PARENT_ID**
+### 14. *Next var is* **G_DRIVE_PARENT_ID**
 
 **We need to enter the gdrive folder id for drive feature**
 
@@ -292,31 +292,31 @@ f) **Click show👇👇**
 
 
 
-15. *Next var is* **CMD_TRIGGER**
+### 15. *Next var is* **CMD_TRIGGER**
 
 **set command prefix**
 
-16. *Next var is* **SUDO_TRIGGER**
+### 16. *Next var is* **SUDO_TRIGGER**
 
 **set command prefix for SUDO users**
 
-17. *Next var is* **UPSTREAM_REPO**
+### 17. *Next var is* **UPSTREAM_REPO**
 
 **Set the value of this to https://github.com/UsergeTeam/Userge**
 
-18. *Next var is* **FINISHED_PROGRESS_STR**
+### 18. *Next var is* **FINISHED_PROGRESS_STR**
 
 **single character for finished progress**
 
-19. *Next var is* **UNFINISHED_PROGRESS_STR**
+### 19. *Next var is* **UNFINISHED_PROGRESS_STR**
 
 **single character for unfinished progress**
 
-20. *Next var is* **CUSTOM_PACK_NAME**
+### 20. *Next var is* **CUSTOM_PACK_NAME**
 
 **You can add custom name for your sticker pack**
 
-21. *Next var is* **ALIVE_MEDIA**
+### 21. *Next var is* **ALIVE_MEDIA**
 
 **set your own custom media for .alive or   you can disable it by putting value 'nothing'   
 Accepted formats for the Value of "ALIVE_MEDIA"
@@ -324,13 +324,13 @@ I) a link to message: https://t.me/theuserge/8
 II) chat and message id separated by |: -1005545442|84565**
 
    
-22. *Next var is* **INSTA_ID**
+### 22. *Next var is* **INSTA_ID**
 
 **It is required for private post downloader**
 
 **Enter your Instagram username**
 
-23. *Next var is* **INSTA_PASS**
+### 23. *Next var is* **INSTA_PASS**
 
 **It is also required for private post downloader**
 
@@ -338,11 +338,11 @@ II) chat and message id separated by |: -1005545442|84565**
 
 ## Only if you are using Heroku 
 
-24. *var is* **HEROKU_API_KEY**
+### 24. *var is* **HEROKU_API_KEY**
 
 **get it from http://dashboard.heroku.com/account**
 
-25. *Next var is* **HEROKU_APP_NAME**
+### 25. *Next var is* **HEROKU_APP_NAME**
 
 **Enter given app name to the heroku app**
 
