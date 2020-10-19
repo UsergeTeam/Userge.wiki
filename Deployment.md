@@ -1,6 +1,11 @@
 # Deployment
 
-## Quick Start
+## Table Of Contents
+
+1. **API_ID** *and* **API_HASH**  [**(Detailed Description)**](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-first-two-vars-are-api_id-and-api_hash)
+
+
+ 
 
 #### What Are Config Vars? 
 
