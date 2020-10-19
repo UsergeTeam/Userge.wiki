@@ -28,13 +28,22 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 1. [**API_ID** and **API_HASH**](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-api_id-and-api_hash)
 
-
 2. [**DATABASE_URL**](https://github.com/UsergeTeam/Userge/wiki/Deployment#2-database_url)
 
 3. [**LOG_CHANNEL_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#3-log_channel_id)
 
+**Non-Mandatory Vars-***
+(UserGe has many non-mandatory vars which are used for extra features)
+
+1. ***LOAD_UNOFFICIAL_PLUGINS***
+
+2.***WORKERS***
+
+3.**G_DRIVE_CLIENT_ID** *and*
+**G_DRIVE_CLIENT_SECRET**
 
 ***
+
 
 
 #### 1. API_ID and API_HASH
@@ -100,12 +109,6 @@ k) Then select connect to cluster method then select and select python3.6 or lat
 
 ## Non-Mandatory Vars
  
-*UserGe has many non-mandatory vars which are used for extra features*
-
-**For a list of all the mandatory and non-mandatory vars** **Go to** [**list**](https://github.com/UsergeTeam/Userge/blob/beta/config.env.sample)
-
- *Now gonna show you how to get values of non-mandatory vars*
-
 1. *first var is* **LOAD_UNOFFICIAL_PLUGINS** 
 
 *Set the value to True if you like to use unofficial plugins*
