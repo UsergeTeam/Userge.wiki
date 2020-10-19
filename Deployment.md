@@ -386,3 +386,12 @@ II) chat and message id separated by |: -1005545442|84565**
 
 **Enter given app name to the heroku app**
 
+## UserGe modes
+
+1. ### User Mode
+
+### HU_STRING_SESSION
+
+**get this using** <code>[**https://GenUserGeString.usergeuserbot.repl.run**](https://GenUserGeString.usergeuserbot.repl.run)</code> **or by running bash genStr in heroku**
+
+
