@@ -22,7 +22,7 @@
 
 Now we going to know how to get values of these mandatory vars.
 
-1. *First two vars are* **API_ID** *and* **API_HASH**
+### 1. First two vars are API_ID and API_HASH
 
 a) **Go to** [**my.telegram.org**](https://my.telegramorg) **then enter your phone number with your country code.**
 
@@ -70,7 +70,7 @@ i) **then select connect to cluster method then select and select python3.6 or l
 
 j) **Cool you have got your DATABASE_URL**
 
-3.*Next var is* **LOG_CHANNEL_ID**
+### 3. Next var is LOG_CHANNEL_ID
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
 
  `[Getting Channel ID]`
