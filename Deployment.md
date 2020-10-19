@@ -33,7 +33,7 @@ c) **Enter Anything as app name and app short name, enter my.telegram.org in url
 **Boom! You have got your API_ID and API_HASH.**
 
 
-2. *Next var is* **DATABASE_URL**
+ ### 2. Next var is DATABASE_URL
 
 a) **First Go to** [**cloud.mongodb.com**](https://cloud.mongodb.com) **then sign up there.**
 
