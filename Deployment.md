@@ -65,29 +65,29 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 15. [**CMD_TRIGGER**](https://github.com/UsergeTeam/Userge/wiki/Deployment#15-cmd_trigger)
 
-16. **SUDO_TRIGGER**
+16. [**SUDO_TRIGGER**](https://github.com/UsergeTeam/Userge/wiki/Deployment#16-sudo_trigger) 
 
-17. **UPSTREAM_REPO**
+17. [**UPSTREAM_REPO**](https://github.com/UsergeTeam/Userge/wiki/Deployment#17-upstream_repo) 
 
-18. **FINISHED_PROGRESS_STR**
+18. [**FINISHED_PROGRESS_STR**](https://github.com/UsergeTeam/Userge/wiki/Deployment#18-finished_progress_str) 
 
-19. **UNFINISHED_PROGRESS_STR**
+19. [**UNFINISHED_PROGRESS_STR**](https://github.com/UsergeTeam/Userge/wiki/Deployment#19-unfinished_progress_str) 
 
-20. **CUSTOM_PACK_NAME**
+20. [**CUSTOM_PACK_NAME**](https://github.com/UsergeTeam/Userge/wiki/Deployment#20-custom_pack_name) 
 
-21. **ALIVE_MEDIA**
+21. [**ALIVE_MEDIA**](https://github.com/UsergeTeam/Userge/wiki/Deployment#21-alive_media) 
 
-22. **INSTA_ID**
+22. [**INSTA_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#22-insta_id) 
 
-23. **INSTA_PASS**
+23. [**INSTA_PASS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#23-insta_pass) 
 
-24. **HEROKU_API_KEY**
+24. [**HEROKU_API_KEY**](https://github.com/UsergeTeam/Userge/wiki/Deployment#24-heroku_api_key) 
 
-25. **HEROKU_APP_NAME**
+25. [**HEROKU_APP_NAME**](https://github.com/UsergeTeam/Userge/wiki/Deployment#25-heroku_app_name) 
 
-26. **HU_STRING_SESSION**
+26. [**HU_STRING_SESSION**](https://github.com/UsergeTeam/Userge/wiki/Deployment#hu_string_session) 
 
-27. **BOT_TOKEN** **&** **OWNER_ID**
+27. [**BOT_TOKEN** **&** **OWNER_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#bot_token-and-owner_id) 
 
 ***
 
