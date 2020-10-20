@@ -285,6 +285,12 @@ Or
 
 ## 28. How to know dyno usage?
 
-    `.usage`
+  `.usage`
+
+## 29. File type issue while downloading from direct link?
+ 
+ Via downloading with direct links due to undefined extension , can give issue while accessing your file after being downloaded. Simple solution for that is to rename it accordingly with correct extension , for this you should know the correct extension for the file you are downloading . You can do it  from your local storage after downloading it or before downloading also via following command -
+`.download direct-link | filename.ext`
+`eg-.download https//xyzzzzzz.com | Titanic.mkv`
 
 
