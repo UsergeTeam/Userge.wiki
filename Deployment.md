@@ -394,27 +394,27 @@ II) chat and message id separated by |: -1005545442|84565**
 A mode defines the client , whether you wanna use userge on user account or as a assistant bot.<br>
 Following this there can be three possible modes- (you need to fill all vars defined for your choosen mode) 
 
-### 1. User Mode
+### 1. USER MODE
  
-**Use UserGe as a user**
+_UserGe as a userbot with user account_
 
-### HU_STRING_SESSION
+**HU_STRING_SESSION**
 
-**get this using** <code>[**https://GenUserGeString.usergeuserbot.repl.run**](https://GenUserGeString.usergeuserbot.repl.run)</code> **or by running bash genStr in heroku**
+_get this using_ <code>[**https://GenUserGeString.usergeuserbot.repl.run**](https://GenUserGeString.usergeuserbot.repl.run)</code> _or by running "bash genStr" in heroku console after deploying & fill it later._
 
-### 2. Bot Mode
+### 2. BOT MODE
 
-**Use UserGe as a bot**
+_UserGe as a assistant bot_
 
-### BOT_TOKEN and OWNER_ID
+ **BOT_TOKEN & OWNER_ID**
 
-**get BOT_TOKEN from** <code>[**@Botfather**](https://t.me/botfather)</code> **Telegram**
+_Get_ **BOT_TOKEN** _from_<code>[**@Botfather**](https://t.me/botfather)</code> **Telegram**
 
-**OWNER_ID= Your user id (not username) get it by running .ids**
+**OWNER_ID**-_Your user id (not username) Get it by running .ids in saved._
 
-### 3. Dual mode
+### 3. DUAL MODE
 
-**Use UserGe as both user and bot**
+_Use UserGe as both user and bot_
 
-**fill all USER MODE and BOT MODE vars**
+_fill all USER MODE and BOT MODE vars_
 
