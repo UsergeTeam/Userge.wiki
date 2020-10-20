@@ -32,7 +32,7 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 3. [**LOG_CHANNEL_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#3-log_channel_id)
 
-4. _VARS DEFINED FOR YOUR_[**MODE**](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes)
+4. _VARS DEFINED FOR YOUR_ [**MODE**](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes)
 
 **Non-Mandatory Vars-**
 (UserGe has many non-mandatory vars which are used for extra features)
