@@ -422,7 +422,7 @@ _fill all USER MODE and BOT MODE vars_
 
 ## DEPLOYING TO HEROKU -
 
-*There are currently three branches in UserGE [REPO]*(https://github.com/UsergeTeam/Userge)-
+**There are currently three branches in UserGE** [**REPO**](https://github.com/UsergeTeam/Userge)
 
 1. **ALPHA** - not stable , only for Devs for testing purposes.
 2. **BETA** - pretty stable , regular updates & changes occur.
