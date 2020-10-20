@@ -79,13 +79,13 @@ Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count wh
 ## 10. If you want help menu as button or want fancy button menu like this 👇
 ![This](https://telegra.ph/file/38c3f2e49844401abfbbe.jpg)
 
-Then use userge as bot i.e botmode. 
+**Then use userge as bot i.e botmode.** 
 
-After setting up userge as bot then do this 👇
+**After setting up userge as bot then do this 👇**
 
 ![This](https://telegra.ph/file/00749e7bb67b36c168e51.jpg)
 
-Then click on main menu 👆, also make sure 👇
+**Then click on main menu 👆, also make sure 👇**
 
 ![This](https://telegra.ph/file/16a099e25ca28647d6662.jpg)
 
