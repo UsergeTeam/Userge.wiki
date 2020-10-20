@@ -6,9 +6,9 @@
 
 _DEPLOYING PART-_
 
-**WITH HEROKU**
+[**WITH HEROKU**](https://github.com/UsergeTeam/Userge/wiki/Deployment#deploying-to-heroku--)
 
-**WITH DOCKER**
+[**WITH DOCKER**](https://github.com/UsergeTeam/Userge/wiki/Deployment#deploying-with-docker-)
 
 **WITH GIT , PYTHON & PIP**
  
@@ -103,17 +103,17 @@ c) Enter Anything as app name and app short name, enter my.telegram.org in url s
 
  #### 2. DATABASE_URL
 
-a) First Go to <code>[**cloud.mongodb.com**](https://cloud.mongodb.com)</code> then sign up there.
+a) **First Go to** <code>[**cloud.mongodb.com**](https://cloud.mongodb.com)</code> **then sign up there.**
 
-b) You will see an option `Build a Cluster`
-Click there 👇👇
+b) **You will see an option `Build a Cluster`
+Click there 👇👇**
 ![This](https://telegra.ph/file/46e58355fe5bf648c8108.jpg)
 
-c) Then you will see Plan selecting section, i have shown it below👇👇
+c) **Then you will see Plan selecting section, i have shown it below👇👇**
 ![This](https://telegra.ph/file/714afabd905531eedc275.jpg)
 _Select free shared cluster plan._
 
-d) You will see region and server section, select all this shown below👇👇
+d) **You will see region and server section, select all this shown below👇👇**
 ![This](https://telegra.ph/file/69b46491ca2143438bc19.jpg)
 _Then click create cluster._
 
@@ -121,21 +121,21 @@ _Then click create cluster._
 https://telegra.ph/file/268f44ba7e1c25f77b1ec.jpg)
 _You have to wait for sometime at this page☝️☝️._
 
-e) After done click on network access(can see option under security section of above image)
+e) **After done click on network access(can see option under security section of above image)**
 
-f) You will see an access panel and select allow access from anywhere👇👇
+f) **You will see an access panel and select allow access from anywhere👇👇**
 ![This](https://telegra.ph/file/8229e06fc38c87e8880ff.jpg)
 
-g) Then click Confirm and wait for sometime till it gets done.
+g) **Then click Confirm and wait for sometime till it gets done.**
 
-h)**After done click on clusters again**
+h) **After done click on clusters again**
 
 i) **Then click on connect👇👇**
 ![This](https://telegra.ph/file/83c30132c4fc2b639f669.jpg)
 
-j) Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.
+j) **Then enter anything as username and password but don't use special symbols like @#$ etc, click on create mongodb user.**
 
-k) Then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.
+k) **Then select connect to cluster method then select and select python3.6 or later as verison then copy the url and replace password with your password and dbname with test.**
 
 <U>_ **Cool!!** you have got your **DATABASE_URL**_
 
@@ -167,7 +167,7 @@ k) Then select connect to cluster method then select and select python3.6 or lat
 
 **So let's start getting values of these vars**
 
-a) **Go to [https://console.developers.google.com/](https://console.developers.google.com/)**
+a) **Go to <code>[https://console.developers.google.com/](https://console.developers.google.com/)**</code>
 
 b) **Sign in with your Google account**
 
@@ -237,6 +237,8 @@ m) **Select desktop app and enter the name then click create👇👇**
 
 ### 8. CURRENCY_API
 
+**go to** <code>[**https://free.currencyconverterapi.com**](https://free.currencyconverterapi.com)</code>
+
 *It is used for currency converter & exchange rate plugin*
 
 **So let's start getting value of this var**
@@ -257,7 +259,7 @@ c) **Check your email inbox which you entered, you will get a confirmation mail 
 
 **So let's start getting value of this var**
 
-a) **Go to** [**http://eepurl.com/bOLOcf**](http://eepurl.com/bOLOcf) **and sign up**
+a) **Go to** <code>[**http://eepurl.com/bOLOcf**](http://eepurl.com/bOLOcf)</code> **and sign up**
 
 b) **After that follow instructions given below in the image👇👇**
 
@@ -273,11 +275,11 @@ b) **After that follow instructions given below in the image👇👇**
 
 **It bans the spamwatch banned users in the groups wherever you are admin**
 
-**Get SpamWatch API from [**@SpamWatch**](https://t.me/spamwatch) in Telegram**
+**Get SpamWatch API from <code>[**@SpamWatch**](https://t.me/spamwatch)</code> in Telegram**
 
 ### 12. OPEN_WEATHER_MAP
 
-**You need to get Weather API From** [**https://openweathermap.org/**](https://openweathermap.org/) 
+**You need to get Weather API From** <code>[**https://openweathermap.org/**](https://openweathermap.org/)</code> 
 
 **So let's start getting value of this var**
 
@@ -303,7 +305,7 @@ d) **You have got your api key :) 👇👇**
 
 **So let's start getting value of this var**
 
-a) **Go to** [**https://www.remove.bg/api**](https://www.remove.bg/api) 
+a) **Go to** <code>[**https://www.remove.bg/api**](https://www.remove.bg/api)</code> 
 
 b) **Click on Get API key👇👇**
 
