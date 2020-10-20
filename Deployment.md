@@ -32,6 +32,8 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 3. [**LOG_CHANNEL_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#3-log_channel_id)
 
+4. **Vars defined for your** [**MODE**](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes)
+
 **Non-Mandatory Vars-**
 (UserGe has many non-mandatory vars which are used for extra features)
 
@@ -85,9 +87,6 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 25. [**HEROKU_APP_NAME**](https://github.com/UsergeTeam/Userge/wiki/Deployment#25-heroku_app_name) 
 
-26. [**HU_STRING_SESSION**](https://github.com/UsergeTeam/Userge/wiki/Deployment#hu_string_session) 
-
-27. [**BOT_TOKEN** **&** **OWNER_ID**](https://github.com/UsergeTeam/Userge/wiki/Deployment#bot_token-and-owner_id) 
 
 ***
 
@@ -362,8 +361,9 @@ f) **Click show👇👇**
 
 ### 21. ALIVE_MEDIA
 
-**set your own custom media for .alive or   you can disable it by putting value 'nothing'   
-Accepted formats for the Value of "ALIVE_MEDIA"<br>
+**set your own custom media for .alive**   
+Accepted formats for the Value of "ALIVE_MEDIA"
+
 I) a link to message: https://t.me/theuserge/8   
 II) chat and message id separated by |: -1005545442|84565**
 
@@ -390,7 +390,9 @@ II) chat and message id separated by |: -1005545442|84565**
 
 **Enter given app name to the heroku app**
 
-## UserGe modes
+## UserGe modes<br>
+A mode defines the client , whether you wanna use userge on user account or as a assistant bot.<br>
+Following this there can be three possible modes- (you need to fill all vars defined for your choosen mode) 
 
 ### 1. User Mode
  
