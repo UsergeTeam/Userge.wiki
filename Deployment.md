@@ -39,7 +39,7 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 2. [**WORKERS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#2-workers)
 
-3. [**G_DRIVE_CLIENT_ID** *&* **G_DRIVE_CLIENT_SECRET**](https://github.com/UsergeTeam/Userge/wiki/Deployment#3-g_drive_cleint_id-&-g_drive_client_secret)
+3. [**G_DRIVE_CLIENT_ID** *&* **G_DRIVE_CLIENT_SECRET**](https://github.com/UsergeTeam/Userge/wiki/Deployment#3-g_drive_client_id--g_drive_client_secret)
 
 4. [**G_DRIVE_IS_TD**](https://github.com/UsergeTeam/Userge/wiki/Deployment#4-g_drive_is_td)
 
@@ -363,7 +363,7 @@ f) **Click show👇👇**
 ### 21. ALIVE_MEDIA
 
 **set your own custom media for .alive or   you can disable it by putting value 'nothing'   
-Accepted formats for the Value of "ALIVE_MEDIA"
+Accepted formats for the Value of "ALIVE_MEDIA"<br>
 I) a link to message: https://t.me/theuserge/8   
 II) chat and message id separated by |: -1005545442|84565**
 
