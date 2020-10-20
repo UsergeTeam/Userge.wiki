@@ -439,15 +439,9 @@ Those vars are used by there respective plugins in userbot.
 
 **NOTE** - *While using [BOT MODE or DUAL MODE](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes) , make sure to add assist. bot to your log channel.*
 
-*How to add non-mandatory vars in heroku?
+**How to add non-mandatory vars in heroku?**
 
-a) <code>[**go to dashboard.heroku.com/**](dashboard.heroku.com)</code>
-
-b) **select your application>>settings>>reveal config vars and follow the image below**👇👇
-
-![](https://telegra.ph/file/03b36e9ffe493447df5d6.jpg)
-
-c) **add var name in "key" and value of that var in "value"**
+*For a detailed guide on how to add non-mandatory vars,* **click** [**here**](https://t.me/UnofficialPluginsHelp/31)
 
 ## DEPLOYING WITH DOCKER 🐳
 
