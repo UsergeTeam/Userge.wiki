@@ -10,7 +10,7 @@ _DEPLOYING PART-_
 
 [**WITH DOCKER**](https://github.com/UsergeTeam/Userge/wiki/Deployment#deploying-with-docker-)
 
-**WITH GIT , PYTHON & PIP**
+[**WITH GIT , PYTHON & PIP**](https://github.com/UsergeTeam/Userge/wiki/Deployment#deploying-with-gitpython--pip)
  
 
 ***
@@ -488,7 +488,27 @@ Check logs with ```docker-compose logs -f```
 
 
  
- 
- 
+ ## DEPLOYING WITH GIT,PYTHON & PIP.
+
+
+`# clone the repo`<br>
+`git clone https://github.com/UsergeTeam/Userge.git`<br>
+`cd Userge`
+
+`# create virtualenv`<br>
+`virtualenv -p /usr/bin/python3 venv`<br>
+`. ./venv/bin/activate`
+
+`# install requirements`<br>
+`pip install -r requirements.txt`
+
+`# Create config.env as given config.env.sample and fill that`<br>
+`cp config.env.sample config.env`
+
+`# get string session and add it to config.env`<br>
+`bash genStr`
+
+`# finally run the Userge ;)`<br>
+`bash run`
 
 
