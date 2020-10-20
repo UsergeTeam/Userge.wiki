@@ -24,7 +24,7 @@ _DEPLOYING PART-_
 _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 **Mandatory Vars-**
-(Minimum required vars needs to setup to make userbot functional.)
+*(Minimum required vars need to setup to make userbot functional.)*
 
 1. [**API_ID** and **API_HASH**](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-api_id-and-api_hash)
 
@@ -35,7 +35,7 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 4. _VARS DEFINED FOR YOUR_ [**MODE**](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes)
 
 **Non-Mandatory Vars-**
-(UserGe has many non-mandatory vars which are used for extra features)
+*(UserGe has many non-mandatory vars which are used for extra features)*
 
 1. [**LOAD_UNOFFICIAL_PLUGINS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#1-load_unofficial_plugins)
 
