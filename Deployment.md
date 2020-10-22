@@ -139,6 +139,8 @@ k) **Then select connect to cluster method then select and select python3.6 or l
 
 <U>_ **Cool!!** you have got your **DATABASE_URL**_
 
+**Make sure to replace password with your password and dbname with test :)** 
+
 ### 3. LOG_CHANNEL_ID
 *for this just make a new **private** channel on telegram and get id of that channel and put it in the value along with -*
 
