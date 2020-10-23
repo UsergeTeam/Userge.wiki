@@ -94,7 +94,6 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 3. **MASTER** - very stable , "updates" can take a while & only merged from BETA after confirming No Bugs.
 
 
-**NOTE** - *While using [BOT MODE or DUAL MODE](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes) , make sure to add assist. bot to your log channel.*
 
 ***
 
@@ -158,7 +157,9 @@ k) **Then select connect to cluster method then select and select python3.6 or l
 
                  OR
 
-   * Send a message to Channel and click on that message » Select **Copy Link** » message link will look like this `https://t.me/22441677554/5 (https://t.me/{channel_id}/{message_id})` copy channel_id (i.e. `22441677554`) » add `-100` in starting of copied channel_id and paste it in vars. `[Example LOG ID: -10022441677554]`
+   * Send a message to Channel and click on that message » Select **Copy Link** » message link will look like this `https://t.me/22441677554/5 (https://t.me/{channel_id}/{message_id})` copy channel_id (i.e. `22441677554`) » add `-100` in starting of copied channel_id and paste it in vars. `[Example LOG ID: -10022441677554]` 
+
+**NOTE** - *While using [BOT MODE or DUAL MODE](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes) , make sure to add assist. bot to your log channel.*
 ---
 
 ## Non-Mandatory Vars
