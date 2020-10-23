@@ -87,6 +87,14 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 25. [**HEROKU_APP_NAME**](https://github.com/UsergeTeam/Userge/wiki/Deployment#25-heroku_app_name) 
 
+**There are currently three branches in UserGE** [**REPO**](https://github.com/UsergeTeam/Userge)
+
+1. **ALPHA** - not stable , only for Devs for testing purposes.
+2. **BETA** - pretty stable , regular updates & changes occur.
+3. **MASTER** - very stable , "updates" can take a while & only merged from BETA after confirming No Bugs.
+
+
+**NOTE** - *While using [BOT MODE or DUAL MODE](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes) , make sure to add assist. bot to your log channel.*
 
 ***
 
@@ -424,12 +432,6 @@ _fill all USER MODE and BOT MODE vars_
 
 ## DEPLOYING TO HEROKU -
 
-**There are currently three branches in UserGE** [**REPO**](https://github.com/UsergeTeam/Userge)
-
-1. **ALPHA** - not stable , only for Devs for testing purposes.
-2. **BETA** - pretty stable , regular updates & changes occur.
-3. **MASTER** - very stable , "updates" can take a while & only merged from BETA after confirming No Bugs.
-
 **STEPS**-
 - *Choose a branch to deploy-* 1. [**MASTER**](https://dashboard.heroku.com/new?button-url=https%3A%2F%2Fgithub.com%2FUsergeTeam%2FUserge&template=https%3A%2F%2Fgithub.com%2FUsergeTeam%2FUserge%2Ftree%2Fmaster) 2. [**BETA**](https://dashboard.heroku.com/new?button-url=https%3A%2F%2Fgithub.com%2FUsergeTeam%2FUserge&template=https%3A%2F%2Fgithub.com%2FUsergeTeam%2FUserge%2Ftree%2Fbeta)<br>
 - _FILL_ [**MANDATORY VARS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#list-of-avaiable-vars)<br>
@@ -438,8 +440,6 @@ _fill all USER MODE and BOT MODE vars_
 
 _NOW YOU CAN ADD OTHER [**NON-MANDATORY VARS**](https://github.com/UsergeTeam/Userge/wiki/Deployment#list-of-avaiable-vars) AS PER YOUR NEEDS._<br>
 Those vars are used by there respective plugins in userbot.
-
-**NOTE** - *While using [BOT MODE or DUAL MODE](https://github.com/UsergeTeam/Userge/wiki/Deployment#userge-modes) , make sure to add assist. bot to your log channel.*
 
 **How to add non-mandatory vars in heroku?**
 
