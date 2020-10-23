@@ -169,7 +169,7 @@ k) **Then select connect to cluster method then select and select python3.6 or l
 
 ### 2. WORKERS
 
-*set the number of workers count you want, default are 4*
+*set the number of workers count you want, defaults are currently depends on cpu cores, So it will be sum of number of cpu cores and 4*
 
 ### 3. G_DRIVE_CLIENT_ID & G_DRIVE_CLIENT_SECRET
 
