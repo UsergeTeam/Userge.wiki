@@ -89,9 +89,9 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 **There are currently three branches in UserGE** [**REPO**](https://github.com/UsergeTeam/Userge)
 
-1. **ALPHA** - not stable , only for Devs for testing purposes.
-2. **BETA** - pretty stable , regular updates & changes occur.
-3. **MASTER** - very stable , "updates" can take a while & only merged from BETA after confirming No Bugs.
+1. **ALPHA** - *not stable , only for Devs for testing purposes.*
+2. **BETA** - *pretty stable , regular updates & changes occur.*
+3. **MASTER** - *very stable , "updates" can take a while & only merged from BETA after confirming No Bugs.*
 
 
 
@@ -99,13 +99,13 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 #### 1. API_ID and API_HASH
 
-a) Go to <code>[**my.telegram.org**](https://my.telegram.org)</code> then enter your phone number with your country code.
+a) **Go to** <code>[**my.telegram.org**](https://my.telegram.org)</code> **then enter your phone number with your country code.**
 
-b) After you are logged in click on Api Development Tools.
+b) **After you are logged in click on Api Development Tools.**
 
-c) Enter Anything as app name and app short name, enter my.telegram.org in url section
+c) **Enter Anything as app name and app short name, enter my.telegram.org in url section**
 
-** Thats it , you"ll get your **API_ID** and **API_HASH.**
+**Thats it** , **you"ll get your** **API_ID** *and* **API_HASH.**
 
 
  #### 2. DATABASE_URL
