@@ -20,7 +20,7 @@ _DEPLOYING PART-_
 *Config vars are basically the variables which configures or modifies userbot's settings for functions which are the basic necessities of plugins.You have to set the proper mandatory vars to make It functional and to start basic features of bot.*<br>
 *You can leave non mandatory vars for now and can add them later.*
 
-### LIST OF AVAIABLE VARS
+### LIST OF Available VARS
 _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 **Mandatory Vars-**
