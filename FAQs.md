@@ -60,19 +60,19 @@ Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count wh
 
 ## 9. How to ?
 
-1. **active botmode**
+### 1. **active botmode**
 
     do `#botmode` in [usergeot](https://t.me/usergeot).
 
-2. **add unofficial plugins**
+### 2. **add unofficial plugins**
 
     do `#unofficialhelp` in usergeot
 
-3. **get string**
+### 3. **get string**
 
     do `#string` in usergeot
 
-4. **setup userge**
+### 4. **setup userge**
 
     do `#usergeguide` and `#tutorial` in usergeot
 
