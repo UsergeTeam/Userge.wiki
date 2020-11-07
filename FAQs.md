@@ -12,7 +12,7 @@ dual-mode = user mode + bot mode (don't setup if you don't want it)
 
 type `.help`
 
-## 3. How can I use this command , bro what's the use of this cmd 🤔 ?
+## 3. How to use a cmd ?
 
 Instead of asking Random users do .`help cmd`(the one which you need help) it will hardly take few seconds.
 
