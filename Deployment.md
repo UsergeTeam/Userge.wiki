@@ -87,7 +87,7 @@ _CLICK ANY VAR IN LIST TO GET ITS DETAILED DESCRIPTION_
 
 25. [**HEROKU_APP_NAME**](https://github.com/UsergeTeam/Userge/wiki/Deployment#25-heroku_app_name) 
 
-**There are currently three branches in UserGE** [**REPO**](https://github.com/UsergeTeam/Userge)
+### **There are currently three branches in UserGE** [**REPO**](https://github.com/UsergeTeam/Userge)
 
 1. **ALPHA** - *not stable , only for Devs for testing purposes.*
 2. **BETA** - *pretty stable , regular updates & changes occur.*
