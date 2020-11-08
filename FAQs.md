@@ -74,7 +74,7 @@ do `#string` in [UserGeOt](https://t.me/usergeot).
 
 do `#usergeguide` and `#tutorial` in [UserGeOt](https://t.me/usergeot).
 
-## 13. If you want help menu as button or want fancy button menu like this 👇
+## 13. How to get Help Menu as Buttons ?
 ![This](https://telegra.ph/file/38c3f2e49844401abfbbe.jpg)
 
 **Then use userge as bot i.e botmode.** 
