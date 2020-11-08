@@ -87,7 +87,7 @@ do `#usergeguide` and `#tutorial` in [UserGeOt](https://t.me/usergeot).
 
 ![This](https://telegra.ph/file/16a099e25ca28647d6662.jpg)
 
-## 14. How to add a button to a note?/Create custom buttons?
+## 14. How to add buttons in Notes/Filters ?
 
 Suppose i am adding a button with a, 
 
@@ -101,7 +101,7 @@ So here is its pattern:-
 
 `hello [test][buttonurl:www.google.com]`
 
-just add it to note now..
+just add it to note/filter now..
 
 ## 15. how to setup Lydia ?
     
