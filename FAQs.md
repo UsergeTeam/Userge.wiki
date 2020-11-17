@@ -1,6 +1,8 @@
    
 
-`The purpose of this page to answer common questions regarding userge`
+```
+The purpose of this page is to answer common questions regarding userge
+```
 
 ***
 
@@ -58,7 +60,7 @@ Dyno saver is basically turning your Dyno off by typing the cmd `.die` (ps:- you
 
 Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count when you went offline but if you come back online within that timeout, it will start to recount from beginning ,you can save huge amount of dyno hours using this🌞
 
-## 9. How to **active botmode** ?
+## 9. How to enable **Botmode** ?
 
 do `#botmode` in [UserGeOt](https://t.me/usergeot).
 
@@ -77,9 +79,9 @@ do `#usergeguide` and `#tutorial` in [UserGeOt](https://t.me/usergeot).
 ## 13. How to get Help Menu as Buttons ?
 ![This](https://telegra.ph/file/38c3f2e49844401abfbbe.jpg)
 
-**Then use userge as bot i.e botmode.** 
+*Then you need to use userge as bot i.e* **Botmode.**
 
-**After setting up userge as bot then do this 👇**
+**After setting up Botmode then do this 👇**
 
 ![This](https://telegra.ph/file/00749e7bb67b36c168e51.jpg)
 
