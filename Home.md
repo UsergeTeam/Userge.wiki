@@ -23,7 +23,7 @@ Hello wonderer!, Here is the way to start your journey to make your Telegram acc
  
 ><b>Moderate level of Python required like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
 
-*Specially, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.*
+Specially, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.
 
 ---
 
