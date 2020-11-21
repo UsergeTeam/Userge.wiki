@@ -1,6 +1,6 @@
 ![Userge-image](https://telegra.ph/file/083ee09d368e0ee991996.jpg)
 
-<pre>Hello wonderer!, Here is the way to start your journey to make your Telegram account automated with UserGe. It is best Open-source Userbot for Telegram to simplify your daily task in convenient way.</pre>
+<pre>Hello wonderer!, Here is the way to start your journey to make your Telegram Account automated with UserGe. It is best Open-source Userbot for Telegram to simplify your daily task in convenient way.</pre>
 
 ## What is UserGe?
 
@@ -19,7 +19,7 @@
 *  Built-in help support (Use **.help**)
 *  and Much more...
 
-><b>**Note** :- Users who wants to make custom plugins needs to have Moderate level of Python like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
+><b>**Note**:-</b> Users who wants to make custom plugins needs to have Moderate level of Python like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc
 
 ## Table Of Contents
 1. [Decorators](https://github.com/UsergeTeam/Userge/wiki/Decorators)
