@@ -1,11 +1,1 @@
-
-## _USERGE REPOSITORY_ 
-* [*Userbot-Repo✌️*](https://github.com/UsergeTeam/Userge)
-* [*Plugins-Repo✌️*](https://github.com/UsergeTeam/Userge-Plugins) 
-
-
-## _JOIN FOR UPDATES & SUPPORT_
-* [*Updates Channel 📢*](https://t.me/theuserge)
-* [*Unofficial Plugins Help🤝*](https://t.me/unofficialpluginshelp)
-* [*Support Group 👥*](https://t.me/usergeot)
-* [*Spam Group ⚠️*](https://t.me/usergespam)
+Specially, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.
