@@ -1,6 +1,6 @@
 ![Userge-image](https://telegra.ph/file/083ee09d368e0ee991996.jpg)
 
-```Hello wonderer!, Here is the way to start your journey to make your Telegram account automated with UserGe. It is best Open-source Userbot for Telegram to simplify your daily task in convenient way.```
+`Hello wonderer!, Here is the way to start your journey to make your Telegram account automated with UserGe. It is best Open-source Userbot for Telegram to simplify your daily task in convenient way.`
 
 ## What is UserGe?
 
