@@ -3,16 +3,16 @@
 # Welcome to the Userge Wiki 
 
   <pre>
-<B><i>Hello wonderer! , Here is the way to start your journey to make your Telegram account automated with userge</b></i>
+<B>Hello wonderer!, Here is the way to start your journey to make your Telegram account automated with UserGe. It is best Open-source Userbot for Telegram to simplify your daily task in convenient way.</b>
 </pre>
 
 ---
 
-## What is Userge ?
+## What is UserGe ?
 
-<u>[UserGe](https://github.com/usergeteam/userge) is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram).</u>
+<b>[UserGe](https://github.com/usergeteam/userge)</b> is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram) by which you can Automate your Telegram account to work like as you want. It comes with salient and descriptive features which help you to manage your task with some easy command.
 
-*It comes with salient and descriptive features* :-
+*Some **Highlighted** features which denotes the Main Motto of UserGe* :-
 
  ✮ *Powerful and Very Useful built-in Plugins*
 
