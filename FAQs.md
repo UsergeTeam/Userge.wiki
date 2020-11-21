@@ -1,18 +1,15 @@
-   
 
-```
-The purpose of this page is to answer common questions regarding userge
-```
+```The Purpose of this page to Answer all your common Questions regarding UserGe```
 
 ***
 
-## 1. What is dualmode ?
+## 1. What is Dual Mode?
 
-dual-mode = user mode + bot mode (don't setup if you don't want it)
+Dual-Mode = User Mode + Bot Mode (Don't setup if you don't want it)
 
-## 2. How to get all cmd list ?
+## 2. How to get All Commands list?
 
-type `.help`
+Type `.help`
 
 ## 3. How to use a cmd ?
 
