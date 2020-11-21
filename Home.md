@@ -19,7 +19,7 @@
 *  Built-in help support (Use **.help**)
 *  and Much more...
 
-><b>Moderate level of Python required like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
+><b>**Note** :- Users who wants to make custom plugins needs to have Moderate level of Python like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
 
 ## Table Of Contents
 1. [Decorators](https://github.com/UsergeTeam/Userge/wiki/Decorators)
