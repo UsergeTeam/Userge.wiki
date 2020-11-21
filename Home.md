@@ -1,35 +1,50 @@
-![Userge-image](https://telegra.ph/file/083ee09d368e0ee991996.jpg)
+![Userge-gif](https://media.giphy.com/media/s9Tu9ROTTTZkw0RULj/giphy.gif)
 
-```
-Hello wonderer!, Here is the way to start your journey to make your Telegram account automated with UserGe. It is best Open-source Userbot for Telegram to simplify your daily task in convenient way.
-```
+# Welcome to the Userge Wiki 
 
-## What is UserGe?
-
-<b>[UserGe](https://github.com/usergeteam/userge)</b> is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram) by which you can Automate your Telegram account to work like as you want. It comes with salient and descriptive features which help you to manage your task with some easy command.
-
-### Features:
-*  Powerful and Very Useful built-in Plugins
-*  Telegram Downloads/ Uploads
-*  Google Drive Downloads/Upload Supported (Also Team Drive Supported!)
-*  Zip/ Unzip/ tar/ Supported
-*  Multi Archives Split/ Combine Supported
-*  PM Permit/ AFK
-*  Notes/ Filters
-*  Plugin Manager
-*  Group Management
-*  Built-in help support (Use **.help**)
-*  and Much more...
- 
-><b>Moderate level of Python required like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
-
+  <pre>
+<B><i>Hello wonderer! , Here is the way to start your journey to make your Telegram account automated with userge</b></i>
+</pre>
 
 ---
 
+## What is Userge ?
+
+<u>[UserGe](https://github.com/usergeteam/userge) is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram).</u>
+
+*It comes with salient and descriptive features* :-
+
+ ✮ *Powerful and Very Useful built-in Plugins*
+
+* `Gdrive ( Team Drives Supported! )`
+
+
+* `Zip / Unzip`
+
+* `Telegram upload / download`
+
+ ✮*Channel & Group log support*
+
+ ✮*Database support*
+
+ ✮*Build-in help support*
+
+ ✮*Easy to Setup & Use*
+
+ ✮<i>Easy to add / port Plugins*</i>
+
+ ✮<i>Easy to write modules with the modified client*</i>
+
+><b>* : Moderate level of python required like data-types, functions, iterators, async/await syntaxes, some modules and libraries like pyrogram, requests, os, aiohttp, etc</b>
+---
+
 ## Table Of Contents
-1. [Decorators](https://github.com/UsergeTeam/Userge/wiki/Decorators)
-2. [Deployment](https://github.com/UsergeTeam/Userge/wiki/Deployment)
-3. [Examples](https://github.com/UsergeTeam/Userge/wiki/Examples)
-4. [How to Use (FAQs)](https://github.com/UsergeTeam/Userge/wiki/FAQs)
+1. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
+2. [*Deployment*](https://github.com/UsergeTeam/Userge/wiki/Deployment)
+3. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
+4. [*FAQs*](https://github.com/UsergeTeam/Userge/wiki/FAQs)
+
+
+---
 
 
