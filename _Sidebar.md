@@ -10,7 +10,7 @@
 
 ## Contributors
 
-Thanks to these awesome peoples who contribute to UserGe and its Community
+Thanks to these awesome peoples who contribute to UserGe and Community
 
 1. [**Rking32**](https://t.me/rking_32) ([GitHub](https://github.com/rking32))
 2. [**K-E-N-W-A-Y**](https://t.me/piracyisbad) ([GitHub](https://github.com/K-E-N-W-A-Y))
