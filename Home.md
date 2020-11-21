@@ -4,7 +4,7 @@ Hello wonderer!, Here is the way to start your journey to make your Telegram acc
 
 ## What is UserGe?
 
-<b>[UserGe](https://github.com/usergeteam/userge)</b> is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram) by which you can Automate your Telegram account to work like as you want. It comes with salient and descriptive features which help you to manage your task with some easy command. A must have Tool for Group or Channel Owner.
+<b>[UserGe](https://github.com/usergeteam/userge)</b> is a Powerful , Pluggable Telegram UserBot written in [Python](https://www.python.org/) using [Pyrogram](https://github.com/pyrogram) by which you can Automate your Telegram account to work like as you want. It comes with salient and descriptive features which help you to manage your task with some easy command. A must have Tool for Group or Channel manage owner or their admins.
 
 ### Features:
 *  Powerful and Very Useful built-in Plugins
@@ -16,12 +16,12 @@ Hello wonderer!, Here is the way to start your journey to make your Telegram acc
 *  Notes/ Filters
 *  Plugin Manager
 *  Group Management
-*  Buil-in help support (Use **.help**)
+*  Built-in help support (Use **.help**)
 *  and Much more...
  
 ><b>Moderate level of Python required like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
 
-Specially, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.
+**Specially**, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.
 
 ---
 
