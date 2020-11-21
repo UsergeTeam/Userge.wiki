@@ -1,1 +1,0 @@
-Specially, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.
