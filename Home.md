@@ -19,7 +19,9 @@ Hello wonderer!, Here is the way to start your journey to make your Telegram acc
 *  Buil-in help support (Use **.help**)
 *  and Much more...
  
-><b>Moderate level of python required like data-types, functions, iterators, async/await syntaxes, some modules and libraries like pyrogram, requests, os, aiohttp, etc</b>
+><b>Moderate level of Python required like Data-types, Functions, Iterators, Async/await syntaxes, Some modules and libraries like Pyrogram, requests, os, aiohttp, etc</b>
+
+Specially, Thanks to these awesome peoples who contribute to UserGe and its Community whether its been Testing, Bug Fixing, Improving & Adding codes or Handling Groups.
 
 ---
 
