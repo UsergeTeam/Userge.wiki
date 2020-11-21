@@ -10,3 +10,5 @@
 8. [*Hemu*](https://t.me/Not_so_dank) ([*GitHub*](https://github.com/lacyboi))
 9. [*Cooldude69*](https://t.me/juznem) ([*GitHub*](https://github.com/jazz667))
 10. [*ItsPahul*](https://t.me/its_Pahul) ([*GitHub*](https://github.com/Pahul124))
+11. [*Alone*](https://t.me/Alone215)
+([*Github*](https://github.com/rameshchatarji)
