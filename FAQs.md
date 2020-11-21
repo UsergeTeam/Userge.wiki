@@ -1,92 +1,96 @@
-
-```The Purpose of this page to Answer all your common Questions regarding UserGe```
+**The Purpose of this page to Answer all your common Questions regarding UserGe**
 
 ***
 
-## 1. What is Dual Mode?
+## 1. How to Setup UserGe?
 
-Dual-Mode = User Mode + Bot Mode (Don't setup if you don't want it)
+Here is Video Tutorial to Deploy or Setup UserGe on your Account with Heroku:
 
-## 2. How to get All Commands list?
+[https://youtu.be/M4T_BJvFqkc](https://youtu.be/M4T_BJvFqkc)
 
-Type `.help`
+To Deploy on your VPS or local machine. Check out the Repository Read Me section
 
-## 3. How to use a cmd ?
+For more Information: Type `#usergeguide` or `#tutorial` in [UserGeOt](https://t.me/usergeot).
 
-Instead of asking Random users do .`help cmd`(the one which you need help) it will hardly take few seconds.
+## 2. How to **Add Unofficial Plugins**?
 
-Eg:- I  can't understand the function of Kang cmd , okay do `.help Kang`.
+Check out this Guide for Heroku
 
-## 4. What is parent id/folder id in gdrive ?
+[https://t.me/UnofficialPluginsHelp/31](https://t.me/UnofficialPluginsHelp/31).
 
-how to get drive/folder parent id:-
+To Enable Unofficial Plugins on your VPS or local machine add or change value to `true` in your `config.env` file.
 
-Go to drive.google.com open an folder that u want to add somewhere,Observe url.
+Type `#unofficialhelp` in [UserGeOt](https://t.me/usergeot).
 
-For folder id,
+## 3. How to Generate String Session ?
 
-`https://drive.google.com/folderview?id=`
+Type `#string` in [UserGeOt](https://t.me/usergeot).
 
-"`12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v`"
-This is ur folder's parent id
+## 4. How to get All Commands list?
 
-For TD(team Drive) id,
+Type `.help` to get All Command list. When you type .help you'll get Modules name. To see which commands include in a specific module Type `.help <module-name>`.
 
-`https://drive.google.com/drive/mobile/folders/" "?sort=13&direction=a`
+## 5. How to use a Command?
 
-"`0AFU0CuwgEOaWUj9PVb`"
-This your TD parent id
+To Know more How a Command works which you get under Modules. Type `.help .<command-name>`
 
-📌**It's just a demo , don't use the same I'd 😂😳**
+## 6. What is SUDO? How to Enable It?
 
-## 5. What is bot mode ?
+With the help of Sudo you can give access to multiple users to use/control your account or Bot.
 
-you can use userge as bots similarly like rose bot and other bots.
+<pre>.help sudo </pre>
 
-## 6. What is sudo ?
 
-sudo means to give someone permission to use your userge Account
+## 7. What is Parent Id/ Folder Id in GDrive? How to Get it?
 
-## 7. How to enable sudo ?
+1. Go to `drive.google.com` Open an folder that you want add, where you uploaded file will store.
 
-`.help` sudo 🙄
+2. Look at the URL of Page
 
-## 8. What is Dyno saver | what is `.die` ?
+<pre>https://drive.google.com/folderview?id=12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v</pre>
 
-Dyno saver is basically turning your Dyno off by typing the cmd `.die` (ps:- you have to manually start it again , you can also use [@HK_heroku_BOT](https://t.me/HK_heroku_BOT) and [@yHerokuBot](https://t.me/yHerokuBot))
+3. This is your Folder's Parent Id
 
-Tip :-> 🌞you can set timeout to turn your dyno off ,it will start to count when you went offline but if you come back online within that timeout, it will start to recount from beginning ,you can save huge amount of dyno hours using this🌞
+<pre>12Ncm5VjoGIKT12eA-cgFOqRZWzVf749v</pre>
 
-## 9. How to enable **Botmode** ?
+### For TD (Team Drive) Id
 
-do `#botmode` in [UserGeOt](https://t.me/usergeot).
+<pre>https://drive.google.com/drive/mobile/folders/0AFU0CuwgEOaWUj9PVb?sort=13&direction=a</pre>
 
-## 10. How to **add unofficial plugins** ?
+This is your TD Parent Id
 
-do `#unofficialhelp` in [UserGeOt](https://t.me/usergeot).
+<pre>0AFU0CuwgEOaWUj9PVb</pre>
 
-## 11. How to **get string** ?
+📌**Note:** It's Just a Demo , Don't use the same ID 😂😳
 
-do `#string` in [UserGeOt](https://t.me/usergeot).
+## 8. What is Bot Mode? How to Enable **Bot Mode**?
 
-## 12. How to **setup userge** ?
+You can use UserGe as bots which execute your all command through the Bot. Similarly like Rose Bot and other Bots.
 
-do `#usergeguide` and `#tutorial` in [UserGeOt](https://t.me/usergeot).
+Type `#botmode` in [UserGeOt](https://t.me/usergeot).
 
-## 13. How to get Help Menu as Buttons ?
-![This](https://telegra.ph/file/38c3f2e49844401abfbbe.jpg)
-
-*Then you need to use userge as bot i.e* **Botmode.**
-
-**After setting up Botmode then do this 👇**
-
-![This](https://telegra.ph/file/00749e7bb67b36c168e51.jpg)
-
-**Then click on main menu 👆, also make sure 👇**
+After Setup Bot Token Enable these thing in BotFather
 
 ![This](https://telegra.ph/file/16a099e25ca28647d6662.jpg)
 
-## 14. How to add buttons in Notes/Filters ?
+## 9. How to Get Help Menu as Inline Mode?
+![This](https://telegra.ph/file/38c3f2e49844401abfbbe.jpg)
+
+To Use Inline Mode You must have enabled Bot Mode!!!
+
+![This](https://telegra.ph/file/00749e7bb67b36c168e51.jpg)
+
+Type your `@botusername` then give space you'll see Inline Menu
+
+## 9. What is Dyno Saver? What is `.die`? Only for Heroku Users
+
+Dyno saver is basically turning your Dyno off by typing the command `.die`
+
+(Ps:- You have to manually start it again from Heroku Account, you can also use [@HK_heroku_BOT](https://t.me/HK_heroku_BOT) and [@yHerokuBot](https://t.me/yHerokuBot))
+
+**Tip:** You can set timeout to turn your dyno off ,it will start to count when you went offline but if you come back online within that timeout, it will start to recount from beginning ,you can save huge amount of dyno hours using this 🌞
+
+## 10. How to Add Buttons in Notes/Filters ?
 
 Suppose i am adding a button with a, 
 
