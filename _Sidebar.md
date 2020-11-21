@@ -6,4 +6,5 @@
 4. [*Hemu*](https://t.me/Not_so_dank) ([*GitHub*](https://github.com/lacyboi))
 5. [*Harsh*](https://t.me/Harsh_br0) ([*GitHub*](https://github.com/Harsh-br0))
 6. [*Rking32*](https://t.me/rking_32) ([*GitHub*](https://github.com/rking32))
+7. [*Krishna-Singhal*](https://t.me/Krishna_Singhal) ([*GitHub*](https://github.com/Krishna-Singhal))
 
