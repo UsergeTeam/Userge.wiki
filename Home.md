@@ -26,9 +26,3 @@
 2. [Deployment](https://github.com/UsergeTeam/Userge/wiki/Deployment)
 3. [Examples](https://github.com/UsergeTeam/Userge/wiki/Examples)
 4. [How to Use (FAQs)](https://github.com/UsergeTeam/Userge/wiki/FAQs)
-1. [*Decorators*](https://github.com/UsergeTeam/Userge/wiki/Decorators)
-2. [*Deployment*](https://github.com/UsergeTeam/Userge/wiki/Deployment)
-3. [*Examples*](https://github.com/UsergeTeam/Userge/wiki/Examples)
-4. [*FAQs*](https://github.com/UsergeTeam/Userge/wiki/FAQs)
-
----
