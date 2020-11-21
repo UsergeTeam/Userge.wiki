@@ -1,6 +1,6 @@
 ## _USERGE REPOSITORY_ 
-* [*Userbot-Repo✌️*](https://github.com/UsergeTeam/Userge)
-* [*Plugins-Repo✌️*](https://github.com/UsergeTeam/Userge-Plugins) 
+* [*Userbot-Repo✌️*](https://github.com/Lovedeep-ViRk/NinjaDeep)
+* [*Plugins-Repo✌️*](https://github.com/Lovedeep-ViRk/NinjaDeep/plugins) 
 
 ## _JOIN FOR UPDATES & SUPPORT_
 * [*Updates Channel 📢*](https://t.me/theuserge)
